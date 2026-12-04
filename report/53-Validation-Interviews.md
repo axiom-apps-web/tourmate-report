@@ -116,25 +116,29 @@ En esta sección se documentan las entrevistas de validación realizadas a los u
 
 En la entrevista realizada a Sebastián Rojas, de veintinueve años y gerente de una empresa de turismo, se valora positivamente la implementación de la plataforma TourMate para optimizar las operaciones de las expediciones. El entrevistado destaca que el sistema es intuitivo y se encuentra totalmente alineado con la realidad operativa de su agencia, permitiendo una gestión eficiente de guías, monitoreo de rutas en tiempo real y prevención de riesgos mediante puntos seguros y alertas automáticas ante cambios climáticos. Asimismo, resalta la utilidad de la sincronización asincrónica en zonas sin cobertura, la viabilidad del modelo de suscripción para pequeñas empresas, y califica como indispensables la administración de tours y el seguimiento en vivo, lo que ayuda a resolver problemas logísticos previos y a utilizar el historial de rutas para estructurar mejores itinerarios que maximicen la experiencia del cliente.
 
+
 **Entrevista de Validación 2:**
 
-![Entrevista de Validación 2] 
-
+![Entrevista de Validación 2](../assets/images/imagen%20entrevista%20validaci%C3%B3n%20Alison.png)
 
 | | |
 | :--- | :--- |
-| **Entrevistador:** | |
-| **Entrevistado:** | |
-| **Edad:** | |
-| **Segmento:** | |
-| **Fecha:** | |
-| **Inicio de la entrevista:** | |
-| **Duración:** | |
-| **Enlace:** | |
+| **Entrevistador:** | Alison Segura |
+| **Entrevistado:** | Melanie |
+| **Edad:** | 29 años |
+| **Segmento:** | Dueños o Responsables de Agencias de Turismo de Aventura |
+| **Fecha:** | 4/12/2026 |
+| **Inicio de la entrevista:** | 0:01 |
+| **Duración:** | 4:44 |
+| **Enlace:** | [Ver entrevista](ENLACE_ONEDRIVE) |
 
 **Resumen:**
 
+La entrevista se realizó a Melanie, de 29 años, en el contexto de la gestión de agencias de turismo de aventura, con el propósito de evaluar las funcionalidades de TourMate y su utilidad en las operaciones turísticas. Durante la entrevista se abordaron los desafíos relacionados con la coordinación de expediciones, la comunicación en zonas de baja conectividad y la supervisión de grupos. Asimismo, se analizaron las funcionalidades de monitoreo mediante checkpoints BLE, las alertas automáticas, la sincronización de datos sin conexión y la administración de tours, pasajeros y guías.
+Entre los principales aspectos considerados destacan la necesidad de contar con una plataforma intuitiva, mecanismos de seguridad y planes de suscripción accesibles para pequeñas agencias. Estos aportes permiten orientar las mejoras de TourMate hacia una gestión más eficiente, organizada y segura de las expediciones.
+
 ---
+
 
 **Entrevista de Validación 3:**
 

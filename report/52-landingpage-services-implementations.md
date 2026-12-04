@@ -1619,8 +1619,6 @@ El repositorio del Web Service en ASP.Net concentró la mayor actividad técnica
 
 ## Conclusiones
 
-
-
 - **Sobre el análisis del problema y la investigación del usuario:** Se concluye que las entrevistas realizadas a dueños de agencias de tours y turistas de aventura permitieron identificar necesidades, expectativas y puntos de dolor relevantes para el desarrollo de TourMate. La información recopilada fue fundamental para la definición de *User Personas*, *Empathy Maps* y *Journey Maps*, los cuales sirvieron como base para la priorización de funcionalidades y la elaboración del *Problem Statement*.
 
 - **Sobre la propuesta de valor y validación inicial:** La elaboración de la *Landing Page* permitió comunicar de forma clara los objetivos, beneficios y funcionalidades principales de TourMate, funcionando como un medio de validación temprana de la idea de negocio. Se evidenció que presentar una interfaz informativa y accesible favorece la comprensión del problema y fortalece el interés de potenciales usuarios y clientes B2B.
@@ -1633,6 +1631,27 @@ El repositorio del Web Service en ASP.Net concentró la mayor actividad técnica
 
 - **Sobre el backend:** La implementación de servicios REST y su conexión con MySQL permitió procesar operaciones de creación y consulta, persistir información y organizar las funcionalidades según los contextos del dominio. La documentación con OpenAPI facilitó comprender y verificar los contratos disponibles para integrar el frontend con el backend.
 
+## Recomendaciones
+
+- **Recomendación prioritaria: implementar y validar la operación offline de extremo a extremo.** Antes del despliegue comercial, el equipo deberá comprobar la continuidad del registro de ubicación, checkpoints BLE, telemetría de los wearables y alertas durante la pérdida de conectividad. La información deberá almacenarse localmente con control de versiones y sincronizarse de manera ordenada al recuperar la red, mostrando al usuario el estado de los datos pendientes y confirmando que fueron enviados correctamente.
+
+- **Fortalecer el monitoreo y la respuesta ante incidentes.** Se recomienda definir reglas claras de severidad para las alertas biométricas, meteorológicas y de desvío de ruta. Cada alerta debe incluir un nivel de prioridad, el contexto necesario para su análisis, el responsable asignado y un registro auditable de acciones. Asimismo, el sistema debe exigir confirmación de recepción y permitir cerrar formalmente el incidente con una resolución documentada.
+
+- **Completar las garantías de privacidad y consentimiento.** La recopilación de ubicación y datos biométricos debe solicitar consentimiento informado, indicar el periodo de retención y finalizar automáticamente al término de la expedición. TourMate debe incorporar control de acceso por roles, registro de auditoría y mecanismos para que cada participante consulte, exporte o solicite la eliminación de sus datos conforme a la normativa aplicable.
+
+- **Ejecutar pruebas técnicas y funcionales continuas.** Se recomienda establecer pruebas unitarias e de integración para los bounded contexts, pruebas de API sobre los contratos REST/OpenAPI y pruebas de interfaz automatizadas para los flujos críticos. Estas pruebas deben incluir escenarios de desconexión, datos incompletos, fallos de sincronización, credenciales inválidas y respuestas de error del backend.
+
+- **Corregir las principales fricciones detectadas en la evaluación heurística.** Deben implementarse primero los problemas de severidad 3: cancelación confirmada de formularios, validación preventiva de capacidad y precios, selección guiada de guías, recuperación clara ante errores HTTP y confirmación visual de operaciones. Posteriormente, deben estandarizarse componentes, CTA y tarjetas de información para mantener consistencia en toda la aplicación.
+
+- **Ampliar y completar la validación con usuarios reales.** El equipo debe incorporar a los participantes pendientes y alcanzar el número previsto de entrevistas por segmento. Las entrevistas deben realizarse en escenarios controlados que simulen pérdida de señal, batería baja, activación del botón de pánico y sincronización diferida. Los resultados deben registrarse, compararse con las hipótesis Lean UX y servir como criterio explícito de aceptación antes de cada nueva versión.
+
+- **Implementar una estrategia de despliegue piloto y observabilidad.** Se recomienda iniciar con un grupo reducido de agencias y rutas representativas, y medir adopción, tasa de sincronización, frecuencia de alertas, tiempos de respuesta, disponibilidad del servicio y errores operativos. La aplicación debe contar con registros centralizados, indicadores de salud y alertas técnicas para detectar fallos de hardware, API o conectividad.
+
+- **Definir un modelo de adopción viable para las agencias pequeñas.** Los planes de suscripción deben ajustarse al tamaño de la agencia, la cantidad de expediciones y los dispositivos incluidos. La propuesta comercial debe comprobar el costo total de propiedad y ofrecer periodos de prueba, acompañamiento de instalación y capacitación a guías y operadores antes de exigir la adopción completa.
+
+- **Escalar el sistema con seguridad y trazabilidad.** Antes de incorporar microservicios o aumentar el volumen de expediciones, se recomienda mantener la separación por bounded context, reforzar las pruebas de carga y de concurrencia, versionar los contratos de API y documentar los mecanismos de respaldo y recuperación ante desastres. Los dispositivos, claves, credenciales y proveedores externos deben administrarse mediante mecanismos seguros y no deben quedar incluidos en los repositorios.
+
+- **Dar continuidad a la mejora del producto mediante indicadores objetivos.** La hoja de ruta debe priorizarse por valor para el usuario y evidencia de medición. Se propone mantener un tablero con indicadores de seguridad, eficiencia operativa, calidad de uso y satisfacción, incluyendo número de incidentes detectados a tiempo, expediciones completadas sin pérdida de datos, tiempo de respuesta al incidente, tasa de finalización de tours y disposición de los turistas a recomendar el servicio.
 
 ### Bibliografía
 
@@ -1642,6 +1661,9 @@ El repositorio del Web Service en ASP.Net concentró la mayor actividad técnica
 - Evans, E. (2003). *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley Professional. Recuperado de [https://www.domainlanguage.com/ddd](https://www.domainlanguage.com/ddd)
 - Newman, S. (2021). *Building Microservices: Designing Fine-Grained Systems* (2nd ed.). O'Reilly Media. Recuperado de [https://samnewman.io/books/building_microservices_2nd_edition](https://samnewman.io/books/building_microservices_2nd_edition)
 - Walls, C. (2022). *Spring in Action* (6th ed.). Manning Publications. Recuperado de [https://www.manning.com/books/spring-in-action-sixth-edition](https://www.manning.com/books/spring-in-action-sixth-edition)
+- Alaz. (s.f.). Software y sistema para agencias de viaje en Perú: Reservas, ventas y gestión para agencias y operadores. https://alaz.pe/software-agencias-viaje-turismo-peru
+- She Travel Smart. (2026, 21 de febrero). Las mejores plataformas para reservar tours y experiencias de viaje. https://shetravelsmart.com/plataformas-reservar-tours-experiencias-viaje/
+- TourAgencyApp. (2025, 24 de septiembre). App para agencias de turismo: Las funcionalidades que no te pueden faltar. https://touragencyapp.com/inspiracion/app-para-agencias-de-turismo-funcionalidades-esenciales/
 
 ## Anexos
 
