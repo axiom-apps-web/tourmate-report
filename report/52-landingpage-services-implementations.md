@@ -1507,8 +1507,6 @@ La aplicación web desplegada en Firebase Hosting (`https://tourmate-axiom.web.a
 *Reviews*
 ![reviews-web](../assets/images/reviews-web.png)
 
-*Profile*
-![profile-web](../assets/images/profile-web.png)
 
 ---
 
@@ -1545,16 +1543,11 @@ La documentación interactiva OpenAPI 3.1 de `tourmate-platform` fue actualizada
 | **Feedback & Reviews** | `Comments` | `/api/v1/comments` | `GET`, `GET /{commentId}`, `POST`, `PUT /{commentId}`, `DELETE /{commentId}` |
 
 ![Endpoints de Profiles, Safety Monitoring Summary, Tourist Monitoring y Safety Monitoring en Swagger UI](../assets/images/web-services-swagger-2.png)
-*Figura 5.38. Documentación interactiva OpenAPI 3.1 en producción mostrando los nuevos endpoints de Profiles, Safety Monitoring Summary, Tourist Monitoring y Safety Monitoring.*
+*Figura 5.38. Documentación interactiva OpenAPI 3.1 en producción mostrando los nuevos endpoints de Profiles, Safety Monitoring Summary y Safety Monitoring.*
 
-![confirmation](../assets/images/confirmation.png)
-*Figura 5.39. Documentación interactiva OpenAPI 3.1 en producción mostrando confirmacion de un payment*
+![swagger](../assets/images/swagger-1.png)
 
-![statistic](../assets/images/statitics.png)
-*Figura 5.40. Documentación interactiva OpenAPI 3.1 en producción mostrando statistics de reviews*
-
-![executions](../assets/images/executions.png)
-*Figura 5.40. Documentación interactiva OpenAPI 3.1 en producción mostrando la creacion de un tour execution*
+![swagger](../assets/images/swagger-2.png)
 
 ---
 
@@ -1592,12 +1585,12 @@ La aplicación web interactiva (Frontend desarrollado en Vue) fue actualizada en
 *Figura 5.40. Despliegue exitoso del frontend Sprint 4 en los servidores de Firebase Hosting .*
 
 
-![deploy-web](../assets/images/deploy-web.png)
+![deploy-web](../assets/images/tours-web.png)
 
 URL: [https://tourmate-axiom.web.app/home](https://tourmate-axiom.web.app/home)
 
 #### 3. Web Services y Base de Datos (Render)
-El backend RESTful desarrollado en ASP.Net con C# y base de datos MySQL fue desplegado nuevamente en **Render** integrando IAM, ACLs, eventos de dominio y la normalización de fechas de facturación a noviembre 2026 en el arranque.
+El backend RESTful desarrollado en ASP.Net con C# fue desplegado nuevamente en **Render** y la base de datos en MySQL en Railway, integrando IAM, ACLs, eventos de dominio y la normalización de fechas de facturación a noviembre 2026 en el arranque.
 
 **Proceso de Actualización en Producción:**
 1. Se integraron las ramas de cada *Bounded Context* en `develop` y `main` dentro de `axiom-apps-web/tourmate-platform` (incluyendo los manejadores de eventos `c4bf211` y las correcciones de repositorios JPA).
@@ -1663,9 +1656,9 @@ El repositorio del Web Service en ASP.Net concentró la mayor actividad técnica
 
 ### Anexo A. Videos de exposiciones
 
-- Exposición AV1: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq)
+- Exposición AV1: [https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq)
 
-- Exposición TB1:
+- Exposición TB2:
 
 ### Anexo B. Videos de entrevistas
 
