@@ -858,23 +858,20 @@ La aplicación web interactiva desarrollada en Vue (`tourmate-web-application`) 
 
 A continuación, se presentan las capturas de pantalla de los módulos funcionales ejecutándose en tiempo real sobre la aplicación web desarrollada en Vue:
 
-![Pantalla de Inicio de la Web Application](../assets/images/tourmate-inicio.jpeg)
+![Pantalla de Inicio de la Web Application](../assets/images/tourmate-inicio.png)
 *Figura 5.14. Pantalla principal y panel de control de la Web Application TourMate en producción.*
 
-![Gestión de Tours y Expediciones](../assets/images/tourmate-gestion-tours.jpeg)
-*Figura 5.15. Módulo de Gestión de Tours: creación de itinerarios, waypoints geográficos y asignación operativa.*
+*Figura  (Gestion de Tours)*
+![Gestion de Tours](../assets/images/gestion.png)
 
-![Monitoreo en Tiempo Real de Expediciones](../assets/images/tourmate-monitoreo.jpeg)
-*Figura 5.16. Módulo de Monitoreo: telemetría en vivo, seguimiento de expediciones activas y geolocalización.*
+*Figura  (Monitoreo de Tours)*
+![Monitoreo de Tours](../assets/images/monitoreo.png)
 
-![Monitoreo de Seguridad e Incidentes](../assets/images/tourmate-incidentes.jpeg)
-*Figura 5.17. Módulo de Seguridad: registro de incidentes, niveles de severidad y protocolos de contingencia.*
+*Figura  (Incidentes)*
+![Incidentes](../assets/images/incidentes.png)
 
-![Gestión de Suscripciones y Facturación](../assets/images/tourmate-facturacion.jpeg)
-*Figura 5.18. Módulo de Suscripciones: selección de planes de agencia, simulación de facturación y estados transaccionales.*
-
-![Reseñas y Calificaciones de Tours](../assets/images/tourmate-comentarios.jpeg)
-*Figura 5.19. Módulo de Feedback: valoraciones por estrellas y testimonios de usuarios en la plataforma.*
+*Figura  (Planes)*
+![Planes](../assets/images/planes.png)
 
 ##### 3. Evidencia de Ejecución de Web Services y Base de Datos (Backend ASP.Net & MySQL)
 Para certificar el correcto funcionamiento de la arquitectura backend bajo DDD y CQRS, se ejecutó un protocolo de pruebas sobre los controladores REST y el motor de persistencia relacional:
@@ -887,7 +884,7 @@ Para certificar el correcto funcionamiento de la arquitectura backend bajo DDD y
 
 *A continuación, se documenta la estructura de tablas relacionales generadas y pobladas automáticamente durante la inicialización de la plataforma:*
 
-![Tablas de Base de Datos MySQL](../assets/images/sprint3-database-evidence.png)
+![Tablas de Base de Datos MySQL](../assets/images/db-mysql.png)
 *Figura 5.14. Esquema de tablas generadas en la base de datos MySQL `tour_mate`.*
 
 **Ejecución de Petición HTTP POST (Creación Exitosa):**
@@ -902,10 +899,6 @@ Para certificar el correcto funcionamiento de la arquitectura backend bajo DDD y
 ![Ejecución de Petición REST - Consulta de Recursos](../assets/images/sprint3-postman-execution-2.png)
 *Figura 5.16. Ejecución de petición HTTP GET devolviendo código de estado 200 OK con el listado de recursos persistidos.*
 
-##### 4. Video de Demostración y Ejecución del Sprint 3
-Siguiendo los lineamientos de evaluación del Sprint Review, se estableció el registro audiovisual técnico demostrando la operatividad integrada de los tres productos (Landing Page, Web Application y Backend RESTful con MySQL):
-
-**Sprint 3 Live Demonstration Video:** `[url]`
 
 
 ---
