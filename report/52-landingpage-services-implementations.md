@@ -1649,6 +1649,9 @@ El repositorio del Web Service en ASP.Net concentró la mayor actividad técnica
 - Evans, E. (2003). *Domain-Driven Design: Tackling Complexity in the Heart of Software*. Addison-Wesley Professional. Recuperado de [https://www.domainlanguage.com/ddd](https://www.domainlanguage.com/ddd)
 - Newman, S. (2021). *Building Microservices: Designing Fine-Grained Systems* (2nd ed.). O'Reilly Media. Recuperado de [https://samnewman.io/books/building_microservices_2nd_edition](https://samnewman.io/books/building_microservices_2nd_edition)
 - Walls, C. (2022). *Spring in Action* (6th ed.). Manning Publications. Recuperado de [https://www.manning.com/books/spring-in-action-sixth-edition](https://www.manning.com/books/spring-in-action-sixth-edition)
+- Alaz. (s.f.). Software y sistema para agencias de viaje en Perú: Reservas, ventas y gestión para agencias y operadores. https://alaz.pe/software-agencias-viaje-turismo-peru
+- She Travel Smart. (2026, 21 de febrero). Las mejores plataformas para reservar tours y experiencias de viaje. https://shetravelsmart.com/plataformas-reservar-tours-experiencias-viaje/
+- TourAgencyApp. (2025, 24 de septiembre). App para agencias de turismo: Las funcionalidades que no te pueden faltar. https://touragencyapp.com/inspiracion/app-para-agencias-de-turismo-funcionalidades-esenciales/
 
 ## Anexos
 
