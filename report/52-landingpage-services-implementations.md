@@ -791,7 +791,7 @@ A continuación, se presentan las secciones correspondientes a la evidencia de d
 
 ##### 3. Repositorio Backend: `tourmate-platform`
 
-*Trazabilidad de desarrollo en la API RESTful construida con Spring Boot 3 y arquitectura Domain-Driven Design (DDD), cubriendo controladores, casos de uso, agregados del dominio y persistencia JPA.*
+*Trazabilidad de desarrollo en la API RESTful construida con .Net 10 y arquitectura Domain-Driven Design (DDD), cubriendo controladores, casos de uso, agregados del dominio y persistencia Entity Framework Core.*
 
 | Hash | Tipo | Módulo / Bounded Context | Descripción del Commit | Autor |
 | :--- | :---: | :--- | :--- | :---: |
