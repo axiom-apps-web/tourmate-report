@@ -108,7 +108,7 @@ En esta sección se documentan las entrevistas de validación realizadas a los u
 | **Fecha:** | 10/11/2026 |
 | **Inicio de la entrevista:** | 00:01 |
 | **Duración:** | 9:42 |
-| **Enlace:** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQCgEKE6eastRZMWiBYn2izrAQ9fCukadRqf3U_oOmGpskI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nVvlDr |
+| **Enlace:** | [https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20221g231_upc_edu_pe/IQCgEKE6eastRZMWiBYn2izrAQ9fCukadRqf3U_oOmGpskI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nVvlDr](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQCgEKE6eastRZMWiBYn2izrAQ9fCukadRqf3U_oOmGpskI?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nVvlDr) |
 
 ---
 
@@ -171,7 +171,7 @@ En la entrevista realizada a Sebastián Rojas, de veintinueve años y gerente de
 | **Fecha:** | 09/11/2026|
 | **Inicio de la entrevista:** | 00:00|
 | **Duración:** | 07:56|
-| **Enlace:** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQChj7dRc8YrSJEmnkm8mQtQAQyQAv7Efdp2UVOv92ghQ4o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nKaomv|
+| **Enlace:** | [https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20221g231_upc_edu_pe/IQChj7dRc8YrSJEmnkm8mQtQAQyQAv7Efdp2UVOv92ghQ4o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nKaomv](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQChj7dRc8YrSJEmnkm8mQtQAQyQAv7Efdp2UVOv92ghQ4o?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=nKaomv)|
 
 **Resumen:**
 
@@ -192,7 +192,7 @@ En la entrevista realizada a Kevyn Arnold Huerta Urribarri de veintidós años, 
 | **Fecha:** | 04/12/2026 |
 | **Inicio de la entrevista:** | 00:00 |
 | **Duración:** | 04:56 |
-| **Enlace:** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g197_upc_edu_pe/IQCRAlTssDnETqYzQCywHARWATpWGNN4XYM6t5bKEP7P-2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ms7dbp |
+| **Enlace:** | [https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241g197_upc_edu_pe/IQCRAlTssDnETqYzQCywHARWATpWGNN4XYM6t5bKEP7P-2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ms7dbp](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g197_upc_edu_pe/IQCRAlTssDnETqYzQCywHARWATpWGNN4XYM6t5bKEP7P-2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ms7dbp) |
 
 **Resumen:**
 
