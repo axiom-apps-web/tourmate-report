@@ -180,20 +180,23 @@ En la entrevista realizada a Kevyn Arnold Huerta Urribarri de veintidós años, 
 ---
 
 **Entrevista de Validación 5:**
-![Entrevista de Validación 5]
+
+![entrevista-de-validacion-5.png](../assets/images/entrevista-de-validacion-5.png)
 
 | | |
 | :--- | :--- |
-| **Entrevistador:** | |
-| **Entrevistado:** | |
-| **Edad:** | |
-| **Segmento:** | |
-| **Fecha:** | |
-| **Inicio de la entrevista:** | |
-| **Duración:** | |
-| **Enlace:** | |
+| **Entrevistador:** | Ysidro Llashag Valeria Milagros |
+| **Entrevistado:** | Eduardo Osorio |
+| **Edad:** | 30 años |
+| **Segmento:** | Turistas de Aventura |
+| **Fecha:** | 04/12/2026 |
+| **Inicio de la entrevista:** | 00:00 |
+| **Duración:** | 04:56 |
+| **Enlace:** | https://youtu.be/spQ4yRYWlyg?si=X8M6ANcaaTuUHmrB |
 
 **Resumen:**
+
+En la entrevista realizada a Eduardo, de 30 años, se destaca su experiencia realizando trekking tres o cuatro veces al año en la sierra peruana y sus principales temores al recorrer zonas aisladas, como perderse, sufrir un accidente sin señal de celular, los cambios repentinos del clima y el mal de altura. El entrevistado califica la aplicación como intuitiva y práctica, y valora especialmente los mapas sin conexión y los checkpoints para orientarse y confirmar que sigue la ruta correcta. Muestra aceptación hacia el uso de un wearable para el monitoreo de ubicación y signos vitales, aunque condiciona su privacidad a que la agencia explique quién accede a sus datos, por cuánto tiempo se almacenan y que el monitoreo termine al finalizar la expedición. Asimismo, plantea dudas sobre la batería, la resistencia al agua y la precisión del dispositivo, y prefiere un botón de pánico físico en el wearable con confirmación de que la alerta fue recibida. Considera muy valiosas las alertas climáticas y de terreno, siempre que indiquen cuándo se actualizó la información sin conexión, y señala que esta tecnología influiría en su elección de agencia, incluso pagando un poco más. Finalmente, destaca la utilidad del diario de viaje automático para conservar sus recuerdos y propone poder personalizarlo y dejar una reseña sobre el tour, el guía y las medidas de seguridad para orientar a otros turistas.
 
 ---
 
