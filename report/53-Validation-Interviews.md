@@ -192,7 +192,7 @@ En la entrevista realizada a Kevyn Arnold Huerta Urribarri de veintidós años, 
 | **Fecha:** | 04/12/2026 |
 | **Inicio de la entrevista:** | 00:00 |
 | **Duración:** | 04:56 |
-| **Enlace:** | https://youtu.be/spQ4yRYWlyg?si=X8M6ANcaaTuUHmrB |
+| **Enlace:** | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g197_upc_edu_pe/IQCRAlTssDnETqYzQCywHARWATpWGNN4XYM6t5bKEP7P-2A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=ms7dbp |
 
 **Resumen:**
 
