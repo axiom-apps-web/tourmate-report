@@ -130,7 +130,9 @@ En la entrevista realizada a Sebastián Rojas, de veintinueve años y gerente de
 | **Fecha:** | 4/12/2026 |
 | **Inicio de la entrevista:** | 0:01 |
 | **Duración:** | 4:44 |
-| **Enlace:** | [Ver entrevista](ENLACE_ONEDRIVE) |
+| **Enlace:** | 
+| **Enlace:** | [Ver video de la Entrevista de Validación 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g402_upc_edu_pe/IQAPsGZsdQ6OQ6x9rB88zRA4AYFW4WqEPyjztgN814ualR4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=m3FNjP) |
+ |
 
 **Resumen:**
 
