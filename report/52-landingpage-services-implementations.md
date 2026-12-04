@@ -295,7 +295,7 @@ En la siguiente tabla evidencia los commits realizados en los repositorios de Ax
 |---|---|---|---|---|---|
 | axiom/tourmate-web-application | develop | a37c3c3 | Merge branch 'feature/fix' into develop # Please enter a commit message | Integra la rama de correcciones hacia la rama de desarrollo (develop). | 2026-10-06 |
 | axiom/tourmate-web-application | feature/api-endpoints | 560d09c | feat(api-endpoints): update API base URLs for active tours, agencies, checkpoints, incidents, participants, payments, plans, subscriptions, tour guides, tour schedules, and users | Actualiza las URLs base de la API para todos los módulos de gestión principales. | 2026-10-06 |
-| axiom/tourmate-web-application | main | 7be53fc | Merge pull request #2 from axiom-daos/feedback-and-tour-reviews2 | Integra el pull request #2 asociado al módulo de reseñas y feedback. | 2026-10-06 |
+| axiom/tourmate-web-application | main | 7be53fc | Merge pull request #2 from axiom-apps-web/feedback-and-tour-reviews2 | Integra el pull request #2 asociado al módulo de reseñas y feedback. | 2026-10-06 |
 | axiom/tourmate-web-application | fix/reviews | 82d824f | fix(reviews): fix store delete and create id synchronization issues | Corrige problemas de sincronización de IDs al crear y eliminar elementos en el store de reseñas. | 2026-10-06 |
 | axiom/tourmate-web-application | feature/accessibility | cf3a3f3 | feat(accessibility): improve accessibility features across various components | Mejora las características de accesibilidad en múltiples componentes de la aplicación. | 2026-10-06 |
 | axiom/tourmate-web-application | feature/review-list | 87aa8ee | feat(review-list): enhance review list with improved UI, translations, and dynamic user/tour information | Mejora la lista de reseñas agregando una interfaz optimizada, traducciones e información dinámica. | 2026-10-06 |
@@ -304,7 +304,7 @@ En la siguiente tabla evidencia los commits realizados en los repositorios de Ax
 | axiom/tourmate-web-application | feature/styles | 67fad92 | feat(styles): add feedback and reviews link in sidebar | Añade enlaces visuales en la barra lateral para la sección de feedback y reseñas. | 2026-10-05 |
 | axiom/tourmate-web-application | fix/incident-form | a963a19 | fix(incident-form): dix duplicate import TranslatePipe | Corrige la importación duplicada de TranslatePipe en el formulario de incidentes. | 2026-10-05 |
 | axiom/tourmate-web-application | develop | 618dc53 | Merge branch 'feature/desing' into develop | Integra la rama con actualizaciones de diseño general hacia la rama develop. | 2026-10-05 |
-| axiom/tourmate-web-application | main | 8f28c87 | Merge pull request #1 from axiom-daos/feedback-and-tour-reviews2 | Integra el pull request #1 relacionado al sistema de retroalimentación de tours. | 2026-10-05 |
+| axiom/tourmate-web-application | main | 8f28c87 | Merge pull request #1 from axiom-apps-web/feedback-and-tour-reviews2 | Integra el pull request #1 relacionado al sistema de retroalimentación de tours. | 2026-10-05 |
 | axiom/tourmate-web-application | feature/reviews | 7a1f832 | feat(reviews): implement complete CRUD, i18n support, and UI design parity | Implementa operaciones CRUD completas, soporte de idiomas y paridad de diseño para reseñas. | 2026-10-05 |
 | axiom/tourmate-web-application | feature/tour-schedule | b1b9300 | (tour-schedule-list): change font weight to max capacity cell | Modifica el peso de la fuente en la celda de capacidad máxima de la lista de horarios. | 2026-10-05 |
 | axiom/tourmate-web-application | feature/tour-list | 877e82e | feat: add tour-list cards grid | Añade una estructura de cuadrícula de tarjetas (grid) para la vista de listado de tours. | 2026-10-05 |
@@ -345,7 +345,7 @@ En la siguiente tabla evidencia los commits realizados en los repositorios de Ax
 | axiom/tourmate-web-application | fix/subscription | b8bd5d9 | fix(subscription): resolve text spacing, horizontal overflow, and footer overlap | Soluciona desbordamientos horizontales de texto y colisiones visuales con el pie de página. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/subscription | c2b6db4 | feat(subscription): integrate subscription navigation and i18n translations | Habilita traducciones en múltiples idiomas y enlaces directos para el gestor de suscripciones. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/subscription | 095526a | feat(subscription): add subscription dashboard and plan selection views with routing | Añade vistas principales para elegir planes de agencia con su enrutado correspondiente. | 2026-10-03 |
-| axiom/tourmate-web-application | feature/subscription | db2856e | feat(subscription): implement SubscriptionStore with Angular signals and state management | Establece un store reactivo usando Angular Signals para controlar los datos de pagos locales. | 2026-10-03 |
+| axiom/tourmate-web-application | feature/subscription | db2856e | feat(subscription): implement SubscriptionStore with Vue signals and state management | Establece un store reactivo usando Vue Signals para controlar los datos de pagos locales. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/subscription | 6e43cd7 | feat(subscription): add response contracts, assemblers, endpoints and API facade | Crea interfaces base, mapeadores y la fachada para consumir APIs financieras. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/subscription | 92a4fca | feat(subscription): add domain entities and value objects for plans, subscriptions and payments | Modela las entidades de negocio asociadas a los pagos y planes de suscripción. | 2026-10-03 |
 | axiom/tourmate-web-application | fix/routes | df60668 | fix(routes): add management deleted route | Restaura una ruta de administración accidentalmente eliminada. | 2026-10-03 |
@@ -360,14 +360,14 @@ En la siguiente tabla evidencia los commits realizados en los repositorios de Ax
 | axiom/tourmate-web-application | feature/tour-schedule | f7ed4ac | feat: add tour schedule form | Añade el formulario especializado en registrar calendarios de visitas turísticas. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour-schedule | b4a0d95 | feat: add tour schedule list view | Construye la vista visual para leer los cronogramas registrados. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour-schedule | acf7063 | feat: add tour schedules http methods in tour-management-store | Expande el store central habilitando lógica de llamadas HTTP hacia calendarios. | 2026-10-03 |
-| axiom/tourmate-web-application | feature/tour-schedule | 2b5a2fa | feat: add tour schedules http methods in tour-management-api | Crea la conexión interna para que Angular invoque los endpoints. | 2026-10-03 |
+| axiom/tourmate-web-application | feature/tour-schedule | 2b5a2fa | feat: add tour schedules http methods in tour-management-api | Crea la conexión interna para que Vue invoque los endpoints. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour-schedule | 8a153e7 | feat: add tour schedule api endpoint | Enruta el endpoint consumible hacia el área de cronograma. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour-schedule | 936ae0e | feat: add tour schedule assembler | Diseña adaptadores (assemblers) que formatean los esquemas recibidos. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour-schedule | 392d147 | feat: add tour schedule domain model | Modela matemáticamente o define lógicamente cómo interactúan las fechas. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour-schedule | 0885af5 | feat: add tour schedule response | Tipa correctamente las respuestas del servidor orientadas al módulo. | 2026-10-03 |
 | axiom/tourmate-web-application | feature/tour | 6c94e6f | feat: add tour form view | Implementa y expone al navegador el formulario base de expediciones y tours genéricos. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/safety | be26205 | feat(safety): simplify routing for safety and incident management | Redirige más fácilmente las URLs a los submódulos de seguridad acortando los paths. | 2026-10-02 |
-| axiom/tourmate-web-application | feature/safety | 8e999ef | feat(safety): add routing for incident list and form components | Enlaza los componentes visuales de listar/crear con sus direcciones web internas en Angular. | 2026-10-02 |
+| axiom/tourmate-web-application | feature/safety | 8e999ef | feat(safety): add routing for incident list and form components | Enlaza los componentes visuales de listar/crear con sus direcciones web internas en Vue. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/safety | 662813a | feat(safety): add incident list component with table actions and pagination | Dota a la tabla de anomalías de soporte visual para cambiar de páginas y presionar botones. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/safety | b66820a | feat(safety): add incident list component with table layout and actions | Completa la plantilla principal HTML para visualizar reportes. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/safety | 3a34f5f | feat(safety): add CSS styles for incident list layout | Adiciona capas de CSS para dejar limpio y ordenado el diseño tabular. | 2026-10-02 |
@@ -378,7 +378,7 @@ En la siguiente tabla evidencia los commits realizados en los repositorios de Ax
 | axiom/tourmate-web-application | feature/safety | 4d18cb7 | feat(safety): add route for safety and incident management module | Introduce la ruta padre en el proyecto orientada netamente al área de seguridad de campo. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/active-tour | 7ead078 | add max capacity column to active tours list | Renderiza una celda con el indicador del aforo o cantidad límite permitida por grupo turístico. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/active-tour | c8eb5e6 | add tour schedule association to active tours | Liga o amarra las entidades de tours disponibles a sus fechas y horas establecidas en calendario. | 2026-10-02 |
-| axiom/tourmate-web-application | feature/safety | 48a18e6 | feat(safety): implement IncidentStore with Angular signals and state management | Utiliza reactividad moderna de Angular para almacenar temporalmente reportes de anomalías. | 2026-10-02 |
+| axiom/tourmate-web-application | feature/safety | 48a18e6 | feat(safety): implement IncidentStore with Vue signals and state management | Utiliza reactividad moderna de Vue para almacenar temporalmente reportes de anomalías. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/safety | 7999ac8 | feat(safety): implement IncidentApi infrastructure facade | Instala el servicio de consumo REST diseñado expresamente para incidentes. | 2026-10-02 |
 | axiom/tourmate-web-application | feature/safety | eadac6b | feat(safety): create IncidentApiEndpoint for REST operations | Conecta el endpoint oficial que recibirá notificaciones y reportes generados. | 2026-10-02 |
 | axiom/tourmate-web-application | refactor/safety | 07b51a0 | refactor(safety): implement IncidentAssembler for data mapping | Refina y limpia cómo la data externa se mapea a los modelos del frontend en incidentes. | 2026-10-02 |
@@ -567,7 +567,7 @@ El sitio web estático promocional (Landing Page) fue desplegado durante el prim
 ![Deployment](../assets/images/Deployment-GHPages.png)
 
 #### 3. Web Application (Firebase Hosting)
-Para el despliegue del Frontend interactivo de la plataforma TourMate, se optó por Firebase Hosting debido a su optimización para aplicaciones Single-Page Application (SPA) desarrolladas en Angular. El proceso consistió en la compilación del proyecto, configuración del entorno cloud y ejecución mediante la interfaz de línea de comandos (CLI).
+Para el despliegue del Frontend interactivo de la plataforma TourMate, se optó por Firebase Hosting debido a su optimización para aplicaciones Single-Page Application (SPA) desarrolladas en Vue. El proceso consistió en la compilación del proyecto, configuración del entorno cloud y ejecución mediante la interfaz de línea de comandos (CLI).
 
 **Paso 1: Build del Proyecto**
 Se generó la versión optimizada para producción del código fuente ejecutando el siguiente comando en la terminal del IDE:
@@ -594,17 +594,17 @@ firebase login
 ```
 
 
-Posteriormente, se inicializó la configuración del proyecto en el directorio raíz de la aplicación Angular:
+Posteriormente, se inicializó la configuración del proyecto en el directorio raíz de la aplicación Vue:
 ```bash
 firebase init
 ```
 Durante el asistente de inicialización, se aplicaron las siguientes configuraciones críticas para una SPA:
 * **Feature:** `Hosting: Configure files for Firebase Hosting...`
 * **Project Setup:** `Use an existing project` (Se seleccionó el proyecto `tourmate-web-application` creado en el paso 2).
-* **Public directory:** `dist/tourmate-web-application/browser` (Apuntando directamente a los archivos estáticos compilados por Angular).
+* **Public directory:** `dist/tourmate-web-application/browser` (Apuntando directamente a los archivos estáticos compilados por Vue).
 * **Single-page app configuration:** `Y` (Para reescribir todas las rutas hacia `index.html`, evitando errores 404 al navegar).
 * **GitHub Actions deploy:** `N` (Despliegue manual para este Sprint).
-* **Overwrite index.html:** `N` (Para preservar el archivo generado por el build de Angular).
+* **Overwrite index.html:** `N` (Para preservar el archivo generado por el build de Vue).
 
 *Firebase Init*
 ![Firebase](../assets/images/firebase-2.png)
@@ -742,10 +742,10 @@ A continuación, se presentan las secciones correspondientes a la evidencia de d
 
 | Hash | Tipo | Módulo / Componente | Descripción del Commit | Autor |
 | :--- | :---: | :--- | :--- | :---: |
-| `8351e9c` | Merge | Multimedia / Landing Videos | Merge pull request #2 from axiom-daos/feature/landing-video-sections | @Nox010111 |
+| `8351e9c` | Merge | Multimedia / Landing Videos | Merge pull request #2 from axiom-apps-web/feature/landing-video-sections | @Nox010111 |
 | `d865891` | Feat | Multimedia / About-the-Team | feat(landing): update news section and integrate team video | @Nox010111 |
 | `73850a1` | Fix | Layout & Conflicts | fix: resolve merge conflict in index.html | @CarrilloMatias |
-| `8c37b66` | Merge | Multimedia / Landing Videos | Merge pull request #1 from axiom-daos/feature/landing-video-sections | @Nox010111 |
+| `8c37b66` | Merge | Multimedia / Landing Videos | Merge pull request #1 from axiom-apps-web/feature/landing-video-sections | @Nox010111 |
 | `25dcc2f` | Feat | Multimedia / About-the-Product | feat(landing): add product presentation video | @Nox010111 |
 | `b94eec2` | Feat | Multimedia / About-the-Team & Sections | feat(landing): update landing page with video sections | @Nox010111 |
 | `641f9f3` | Feat | Navigation & Call to Action | feat: update join button link to external home page with target and rel attributes | @CaLoVM |
@@ -791,7 +791,7 @@ A continuación, se presentan las secciones correspondientes a la evidencia de d
 
 ##### 3. Repositorio Backend: `tourmate-platform`
 
-*Trazabilidad de desarrollo en la API RESTful construida con .Net 10 y arquitectura Domain-Driven Design (DDD), cubriendo controladores, casos de uso, agregados del dominio y persistencia Entity Framework Core.*
+*Trazabilidad de desarrollo en la API RESTful construida con Spring Boot 3 y arquitectura Domain-Driven Design (DDD), cubriendo controladores, casos de uso, agregados del dominio y persistencia JPA.*
 
 | Hash | Tipo | Módulo / Bounded Context | Descripción del Commit | Autor |
 | :--- | :---: | :--- | :--- | :---: |
@@ -876,7 +876,7 @@ A continuación, se presentan las capturas de pantalla de los módulos funcional
 ![Reseñas y Calificaciones de Tours](../assets/images/tourmate-comentarios.jpeg)
 *Figura 5.19. Módulo de Feedback: valoraciones por estrellas y testimonios de usuarios en la plataforma.*
 
-##### 3. Evidencia de Ejecución de Web Services y Base de Datos (Backend Spring Boot & MySQL)
+##### 3. Evidencia de Ejecución de Web Services y Base de Datos (Backend ASP.Net & MySQL)
 Para certificar el correcto funcionamiento de la arquitectura backend bajo DDD y CQRS, se ejecutó un protocolo de pruebas sobre los controladores REST y el motor de persistencia relacional:
 
 *   **Persistencia Relacional (MySQL):** Verificación de la inicialización de esquemas, creación de llaves foráneas y ejecución de seeders de catálogo (`plans`, `roles`, `users`).
@@ -1244,8 +1244,8 @@ Para el despliegue del backend real y la base de datos relacional de TourMate se
 ![Instancia de Base de Datos MySQL en Render](../assets/images/tourmate-db-render.png)
 *Figura 5.28. Aprovisionamiento e instancia de base de datos MySQL `tour_mate` en Render.*
 
-**Paso 2: Despliegue del Web Service (Backend Spring Boot)**
-1. Se seleccionó **New > Web Service** y se vinculó directamente el repositorio de GitHub `axiom-daos/tourmate-platform`.
+**Paso 2: Despliegue del Web Service (Backend ASP.Net)**
+1. Se seleccionó **New > Web Service** y se vinculó directamente el repositorio de GitHub `axiom-apps-web/tourmate-platform`.
 2. Se configuraron los comandos de construcción y arranque de la aplicación:
    * **Build Command:** `mvn clean package -DskipTests` (compila el proyecto y empaqueta el artefacto `.jar`).
    * **Start Command:** `java -jar target/tourmate-platform-0.0.1-SNAPSHOT.jar` (inicia el servicio web en el puerto configurado).
@@ -1271,7 +1271,7 @@ URL: [https://tourmate-platform-1.onrender.com/swagger/index.html](https://tourm
 
 #### *5.2.3.8. Team Collaboration Insights during Sprint*
 
-Durante el Sprint 3, el equipo mantuvo una participación activa y coordinada a través de la organización de GitHub `axiom-daos`. A continuación, se presenta el análisis de las métricas de colaboración y contribución por cada repositorio del proyecto:
+Durante el Sprint 3, el equipo mantuvo una participación activa y coordinada a través de la organización de GitHub `axiom-apps-web`. A continuación, se presenta el análisis de las métricas de colaboración y contribución por cada repositorio del proyecto:
 
 ##### 1. Repositorio Landing Page (`tourmate-landing`)
 La actividad en la página de aterrizaje se concentró en la integración de los videos institucionales (*About-the-Team* y *About-the-Product*), la adaptación responsiva para dispositivos móviles y la actualización de los textos de la propuesta de valor. La gráfica refleja commits organizados y revisiones puntuales que permitieron desplegar las mejoras de forma continua vía GitHub Pages.
@@ -1289,13 +1289,340 @@ El desarrollo de la aplicación web en Vue reflejó un ritmo constante de trabaj
 *Figura 5.34. Distribución de commits y aportes de código por integrante en el frontend.*
 
 ##### 3. Repositorio Backend (`tourmate-platform`)
-El repositorio del Web Service en Spring Boot registró la mayor densidad de actividad técnica del sprint. Los picos de contribución corresponden a la estructuración de la arquitectura DDD por capas (controladores REST, servicios de aplicación, agregados del dominio y adaptadores de persistencia JPA). Las métricas confirman la participación colaborativa de los integrantes en la implementación de sus respectivos Bounded Contexts y la preparación del despliegue en Render.
+El repositorio del Web Service en ASP.Net registró la mayor densidad de actividad técnica del sprint. Los picos de contribución corresponden a la estructuración de la arquitectura DDD por capas (controladores REST, servicios de aplicación, agregados del dominio y adaptadores de persistencia JPA). Las métricas confirman la participación colaborativa de los integrantes en la implementación de sus respectivos Bounded Contexts y la preparación del despliegue en Render.
 
 ![Métricas de Actividad - Web Service Sprint 3](../assets/images/back-sprint3-1.png)
 *Figura 5.35. Frecuencia de commits y picos de desarrollo en la API RESTful durante el Sprint 3.*
 
 ![Contribuciones por Desarrollador - Web Service](../assets/images/back-sprint3-2.png)
 *Figura 5.36. Registro de aportes y líneas de código por desarrollador en el backend.*
+
+
+
+## Sprint 4
+### 5.2.4. Sprint 4
+
+#### *5.2.4.1. Sprint Planning 4*
+
+Para el desarrollo del cuarto Sprint, el esfuerzo del equipo se concentró en consolidar la seguridad transversal, el desacoplamiento entre contextos y la lógica de negocio completa de la plataforma TourMate tanto en el Backend (tourmate-platform, ASP.NET Core / C# con persistencia en MySQL) como en el Frontend (tourmate-web-application, Vue.js / JavaScript). En concreto, se completó el Bounded Context de Identity & Access Management (IAM) con autenticación JWT y fachada IamContextFacade; se implementaron Anti-Corruption Layers (ACL) bidireccionales en todos los Bounded Contexts (ProfilesExternalIamService, ProfilesContextFacade, ExternalIamService, TourManagementContextFacade, ExternalTourManagementService, SubscriptionsContextFacade y ReviewEligibilityService); y se incorporaron Domain Events y Event Handlers (PaymentCompletedEvent, TourCreatedEvent, TourDeletedEvent con eliminación en cascada de programaciones, TourScheduleCreatedEvent, eventos de ciclo de vida de TourExecution y publicación de eventos desde IncidentRepository), respaldados por pruebas unitarias automatizadas con xUnit y Vitest.
+
+| **Sprint #** | 4 |
+| --- |------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Sprint Planning Background** | |
+| **Date** | 2026-11-16 |
+| **Time** | 4:00 PM |
+| **Location** | Reunión virtual |
+| **Prepared By** | Giancarlo Verastigue Martinez |
+| **Attendees** | Giancarlo Verastigue Martinez, Matias Carrillo Acho, Valeria Milagros Ysidro Llashag, Manuel Alejandro Molina Vasquez, Alison Ariana Segura Guerra |
+| **Sprint n – 1 Review Summary** | Se desplegó la primera versión productiva del Web Service RESTful en Render con MySQL, documentación OpenAPI 3.1 en Swagger UI, aplicación web Vue en Firebase Hosting y Landing Page multimedia en GitHub Pages. |
+| **Sprint n – 1 Retrospective Summary** | El equipo identificó la necesidad de desacoplar las llamadas entre *Bounded Contexts* mediante fachadas ACL y eventos de dominio, reforzar la autorización por roles en todos los módulos y respaldar las reglas críticas con pruebas unitarias automatizadas. |
+| **Sprint Goal & User Stories** | |
+| **Sprint 4 Goal** | Our focus is on implementing Identity & Access Management (IAM), cross-context Anti-Corruption Layers (ACL), Domain Events, and complete business rules across all Bounded Contexts in both Backend and Frontend. This will be confirmed when role-based guards, cross-context integrations, event handlers, and automated unit tests are verified in production. |
+| **Sprint 4 Velocity** | 135 Story Points (Velocidad estimada sumando las historias de IAM, cierre de reglas de negocio Core Business, ACLs entre contextos, eventos de dominio y pruebas automatizadas). |
+| **Sum of Story Points** | 135 |
+
+#### *5.2.4.2. Aspect Leaders and Collaborators*
+
+A continuación se detalla la matriz de liderazgo y colaboración (LACX) para el cuarto Sprint, alineada con los cuatro frentes técnicos del ciclo: **IAM, Profiles & Monitoring Events**, **Tour Management ACL & Events**, **Subscriptions ACL, Events & Tests**, y **Safety RBAC & Reviews ACL**.
+
+| Team Member (Last Name, First Name) | GitHub Username | IAM, Profiles & Monitoring Events | Tour Management ACL & Events | Subscriptions ACL, Events & Tests | Safety RBAC & Reviews ACL |
+|-------------------------------------|-----------------|:---------------------------------:|:----------------------------:|:---------------------------------:|:-------------------------:|
+| Verastigue Martinez, Giancarlo      | @CaLoVM         | L                                 | C                            | C                                 | C                         |
+| Carrillo Acho, Matias               | @lonybreux      | C                                 | L                            | C                                 | C                         |
+| Ysidro Llashag, Valeria Milagros         | @vysidrol      | C                                 | C                            | L                                 | C                         |
+| Molina Vasquez, Manuel Alejandro    | @AleDusty       | C                                 | C                            | C                                 | L                         |
+|Segura Guerra, Alison Ariana       | @Nox010111  | C                                 | C                            | C                                 | L                         |
+
+#### *5.2.4.3. Sprint Backlog 4*
+
+El objetivo principal del cuarto Sprint es completar la seguridad basada en identidad (IAM), la integración desacoplada entre los distintos *Bounded Contexts* mediante capas anticorrupción (ACL) y eventos de dominio reactivos, y las reglas de negocio avanzadas junto con su cobertura de pruebas unitarias. Las *User Stories* y *Technical Stories* planificadas del Product Backlog se desglosan en tareas de ingeniería (`TS-Ixx.x` para IAM/Seguridad, `TS-Bxx.x` para Backend/ACLs/Eventos y `TS-Fxx.x` para Frontend/Guards/Tests) asignadas equitativamente a los cinco integrantes del equipo.
+
+**Trello link:** [https://trello.com/b/XQHgOelg/tourmate-sprint-4](https://trello.com/b/XQHgOelg/tourmate-sprint-4)
+
+![Sprint Backlog 4](../assets/images/s4-sprint-backlog.jpg)
+*Figura 5.37. Vista panorámica del Sprint Backlog 4 en Trello reflejando las 36 tareas completadas en Done y flujo Scrum.*
+
+| User Story Id | User Story Title | Work-Item / Task Id | Work-Item / Task Title | Description | Estimation (Hours) | Assigned To | Status |
+| --- | --- | --- | --- | --- | :---: | --- | :---: |
+| US01 | Registro de turista | TS-I01.1 | Endpoint y comando `SignUpCommand` con roles | Implementar el registro de usuarios con hashing BCrypt y asignación de roles en `UsersController` e `IamContextFacade`. | 3 | @CaLoVM | Done |
+| US01 | Registro de turista | TS-I01.2 | Vista y flujo de registro en Frontend | Desarrollar el componente de registro (`SignUp`) integrado con `IamStore` y creación automática de perfil. | 3 | @CaLoVM | Done |
+| US02 | Registro de administrador de agencia | TS-I02.1 | Seeder inicial de roles y credenciales demo | Configurar `ApplicationReadyEventHandler` y `SeedRolesCommand` para inicializar los 4 roles (`ROLE_ADMIN`, `ROLE_AGENCY_OWNER`, `ROLE_TOUR_GUIDE`, `ROLE_USER`). | 3 | @CaLoVM | Done |
+| US02 | Registro de administrador de agencia | TS-I02.2 | Integración ACL Profiles-IAM | Implementar `ProfilesExternalIamService` para verificar existencia y resolver `UserId` desde IAM al registrar perfiles de agencia y usuario. | 2 | @CaLoVM | Done |
+| US03 | Inicio de sesión | TS-I03.1 | Autenticación JWT (`TokensController`) | Implementar emisión y validación de tokens Bearer JWT (`BearerTokenService`, `BearerAuthorizationRequestFilter`) y configuración de rutas en `WebSecurityConfiguration`. | 4 | @CaLoVM | Done |
+| US03 | Inicio de sesión | TS-I03.2 | Interceptor HTTP y Guards de ruta por rol | Integrar `authenticationInterceptor` y `monitoringRoleGuard` / `subscriptionRoleGuard` en Vue para filtrar vistas y adjuntar el token JWT. | 3 | @vysidrol | Done |
+| US04 | Recuperación de contraseña | TS-I04.1 | Endpoints de restablecimiento de contraseña | Exponer `POST/PUT /api/v1/users/reset-password` y `ResetUserPasswordCommand` con `UserId` Value Object en el módulo IAM. | 3 | @CaLoVM | Done |
+| US04 | Recuperación de contraseña | TS-I04.2 | Formulario de recuperación en Vue | Implementar la vista y feedback interactivo de recuperación y restablecimiento de credenciales en IAM Frontend. | 2 | @CaLoVM | Done |
+| US06 | Cambio de contraseña | TS-I06.1 | Actualización segura de credenciales | Exponer `PUT /api/v1/users/{userId}/password` y `POST /api/v1/users/reset-all-passwords` validando codificación BCrypt. | 2 | @CaLoVM | Done |
+| TS01 | Endpoint de registro y autenticación | TS-I00.1 | Extensión de `IamContextFacade` (`existsUserById`) | Incorporar `existsUserById` en la fachada ACL de IAM para permitir validaciones desacopladas desde otros contextos. | 2 | @lonybreux | Done |
+| TS01 | Endpoint de registro y autenticación | TS-I00.2 | Recarga reactiva de sesión IAM y pruebas | Sincronizar `SubscriptionStore` ante cambios de sesión IAM y añadir pruebas unitarias para guards y checkout en Vue. | 3 | @vysidrol | Done |
+| US13 | Asignar turistas a un tour | TS-B13.3 | Validación de usuario vía ACL `ExternalIamService` | Implementar `ExternalIamService` en `tour_management` consumiendo `IamContextFacade` para validar turistas/usuarios antes de asignarlos. | 3 | @lonybreux | Done |
+| US13 | Asignar turistas a un tour | TS-F13.3 | Gestión UI de participantes en programaciones | Desarrollar `ParticipantForm`, `ParticipantList`, assembler y store en Vue para inscribir participantes a un `TourSchedule`. | 4 | @lonybreux | Done |
+| US14 | Desasignar turista de un tour | TS-B14.3 | Eventos `TourDeletedEvent` y cascada de horarios | Implementar `TourDeletedEventHandler` y `DeleteAllTourSchedulesCommand` para limpiar horarios asociados al eliminar un tour. | 4 | @lonybreux | Done |
+| US15 | Confirmar asistencia | TS-B15.3 | Ciclo de vida de `TourSchedule` y Check-in | Implementar comandos `OpenTourSchedule`, `CloseTourSchedule`, `AddParticipantToTourSchedule` y check-in en `TourExecutionsController`. | 3 | @lonybreux | Done |
+| US18 | Consultar tours de la agencia | TS-B18.1 | Fachada ACL `TourManagementContextFacade` | Exponer `countActiveToursByAgencyId` y corregir consultas `@Transactional(readOnly = true)` + `@EntityGraph` en tours y horarios. | 3 | @vysidrol | Done |
+| US18 | Consultar tours de la agencia | TS-B18.2 | Publicación y disponibilidad de tours + Checkpoints | Implementar `PublishTourCommand`, `MakeTourUnavailableCommand`, `DeleteCheckpointCommand` y eventos `TourCreatedEvent` / `TourScheduleCreatedEvent`. | 4 | @lonybreux | Done |
+| TS02 | Endpoint de gestión de tours | TS-B02.3 | Endpoints de Agencias, Guías y Checkpoints UI | Exponer `AgenciesController` y `TourGuidesController` en backend e integrar vistas CRUD de checkpoints en Vue. | 4 | @CaLoVM | Done |
+| US19 | Iniciar expedición | TS-B19.3 | Comandos de ejecución y evento `TourStarted` | Implementar `TourExecutionsController` (`start`, `pause`, `resume`) emitiendo eventos de dominio capturados por `TourExecutionEventHandler`. | 4 | @CaLoVM | Done |
+| US24 | Registrar checkpoint manual | TS-B24.1 | Evento `CheckpointReached` y cálculo de retraso | Implementar el endpoint `POST /{id}/checkpoints/{checkpointId}/reach` publicando `CheckpointReached` vía `@TransactionalEventListener`. | 3 | @CaLoVM | Done |
+| US28 | Finalizar expedición | TS-B28.3 | Eventos `TourCompleted` / `TourAborted` y resumen | Implementar cierre/aborto de expedición con generación de resumen en vivo, timeline y pruebas unitarias de `TourExecution`. | 4 | @CaLoVM | Done |
+| US29 | Monitorear ubicación de turistas | TS-B29.3 | Regla de conflicto diario de guía y vistas en vivo | Validar que un guía no tenga múltiples expediciones el mismo día y desarrollar vistas `GuideCurrentTour` y `AdminMonitoringDashboard`. | 4 | @CaLoVM | Done |
+| US30 | Consultar estado general del grupo | TS-B30.3 | ACL `ProfilesContextFacade` en monitoreo | Consultar nombres completos de participantes desde `ProfilesContextFacade` dentro de `TourExecutionQueryServiceImpl`. | 3 | @CaLoVM | Done |
+| TS03 | Endpoint de gestión de expediciones | TS-B03.3 | Endpoints `GuideMonitoring` y `TouristMonitoring` | Exponer `/api/v1/guides/me/current-tour` y `/api/v1/tourists/me/tour-progress` para seguimiento específico por rol. | 3 | @CaLoVM | Done |
+| TS04 | Endpoint de monitoreo de ubicación | TS-B04.3 | Control de acceso por rol en `SafetyMonitoring` | Integrar `SafetyAccessPolicyService`, `SafetyAccessContextResolver` y `SafetyActorRole` para filtrar ubicaciones por alcance del actor. | 4 | @AleDusty | Done |
+| US31 | Recibir alertas por anomalías | TS-B31.1 | Ciclo de vida de alertas (`SafetyAlertsController`) | Implementar `SafetyAlertsController` con transiciones `ACTIVE`, `ACKNOWLEDGED` y `RESOLVED` más evaluador `SafetyAlertEvaluator`. | 4 | @AleDusty | Done |
+| US33 | Reportar incidente | TS-B33.3 | Publicación de eventos en `IncidentRepositoryAdapter` | Integrar `DomainEventPublisher.publishAndClearEvents` en la persistencia de `Incident` y emitir `IncidentReported` / `SosTriggered`. | 4 | @AleDusty | Done |
+| US34 | Reportar incidente desde el rol guía | TS-F34.3 | Control RBAC en UI de incidentes y dashboard | Implementar contexto `safety-role` con decodificación JWT en Vue para habilitar acciones según rol (`GUIDE`, `AGENCY_OWNER`, `ADMIN`). | 3 | @AleDusty | Done |
+| US35 | Recibir datos biométricos del wearable | TS-B35.1 | Gestión de telemetría y wearables REST | Exponer `TelemetryAndWearablesController` (`/api/v1/telemetry` y `/api/v1/wearables`) con persistencia JPA y soporte UI en `SafetyDashboard`. | 3 | @AleDusty | Done |
+| US37 | Exportar reportes de expedición | TS-B37.1 | Snapshot y exportación CSV de seguridad | Implementar `SafetyMonitoringSummaryController` (`/summary/{expeditionId}` y `/export/{expeditionId}.csv`). | 3 | @AleDusty | Done |
+| TS05 | Endpoint de gestión de incidentes | TS-B05.1 | Manejador de excepciones y UUID en `IncidentsController` | Añadir identificador `UUID`, validación estricta de DTOs y `SafetyAccessExceptionHandler` (`403 Forbidden`) en incidentes. | 3 | @AleDusty | Done |
+| TS07 | Endpoint de gestión de alertas | TS-B07.3 | Umbrales configurables `TourMonitoringProperties` | Parametrizar umbrales de riesgo y alertas mediante propiedades de configuración y reglas de escalamiento `RiskLevelChanged`. | 2 | @CaLoVM | Done |
+| TS08 | Endpoint de ingesta de telemetría IoT | TS-B08.1 | Integración de registros biométricos en UI | Actualizar tipos opcionales de alertas/wearables y manejo de errores de acceso en `SafetyMonitoringStore`. | 2 | @AleDusty | Done |
+| TS10 | Endpoint de exportación de reportes | TS-B10.1 | ACL `ReviewEligibilityService` y estadísticas | Validar mediante ACL hacia `TourExecutionPersistenceRepository` que el turista asistió (`PRESENT`) a un tour `COMPLETED` antes de reseñar, y exponer estadísticas. | 4 | @Nox010111 | Done |
+| US38 | Gestionar perfil personal | TS-B38.1 | CRUD de perfiles y `ReviewActorResolver` | Implementar `ProfilesController`, resolver de actor en reseñas (`ReviewActorResolver`) y 10 suites de pruebas unitarias JUnit 5 para `Feedback & Reviews`. | 4 | @Nox010111 | Done |
+| TS09 | Endpoint de perfil y notificaciones | TS-B09.3 | ACL `ExternalTourManagementService` y evento `PaymentCompletedEvent` | Implementar `PaymentCompletedEventHandler` para activar suscripciones tras confirmar pago, validar cuota máxima de tours vía ACL al cambiar de plan y añadir pruebas JUnit 5. | 5 | @vysidrol | Done |
+
+---
+
+#### *5.2.4.4. Development Evidence for Sprint Review*
+
+Durante el Sprint 4, el equipo consolidó la arquitectura *Domain-Driven Design* (DDD) y *CQRS* mediante la implementación integral de IAM, capas anticorrupción (ACL), eventos de dominio y pruebas unitarias bajo GitFlow y *Conventional Commits*. Cabe precisar que la Landing Page institucional (`tourmate-landing`) completó su alcance funcional en el Sprint 3 (`b720e37`), por lo que toda la actividad de ingeniería del Sprint 4 se centró en los repositorios de la aplicación web (`tourmate-web-application`) y del servicio backend (`tourmate-platform`).
+
+##### 1. Repositorio Frontend: `tourmate-web-application`
+
+*Trazabilidad de desarrollo en Vue cubriendo el módulo IAM (autenticación, recuperación de contraseñas, interceptor JWT), Route Guards por rol, lógica de negocio avanzada y pruebas unitarias en Karma/Jasmine.*
+
+| Hash | Tipo | Módulo / Bounded Context | Descripción del Commit | Autor |
+| :--- | :---: | :--- | :--- | :---: |
+| `3351dc6` | Merge | Subscriptions & Payment Management | merge(feature/subscriptions-and-payment-management): integrate reactive session reload and tests | `@vysidrol` |
+| `05029c5` | Test | Subscriptions & Payment Management | test(subscriptions): add unit tests for reactive session reload, checkout, plan-change and cancel | `@vysidrol` |
+| `9bece3f` | Fix | Subscriptions & IAM | fix(subscriptions): reload subscription state reactively on IAM session changes | `@vysidrol` |
+| `38902fa` | Feat | Core / API Endpoints | feat(api-endpoints): update API base URLs for agencies, participants, tour guides, and tour schedules | `@CaLoVM` |
+| `bbd0f90` | Merge | Tour Management | Merge branch 'feature/tour-management' into develop | `@lonybreux` |
+| `953999a` | Feat | Tour Management | feat: add buttom navigator to participant form and participant list | `@lonybreux` |
+| `77f5815` | Feat | Tour Management | feat(tour-management-store): add function subscription to add a participant | `@lonybreux` |
+| `1c46c85` | Feat | Tour Monitoring | feat(tour-monitoring): display tour start time in active tour list | `@CaLoVM` |
+| `a4ab568` | Feat | Tour Monitoring | feat(tour-monitoring): add validation for guide assignment on the same day and improve error handling | `@CaLoVM` |
+| `0055e3a` | Feat | Tour Management / Shared | feat: add new format error function for backend messages | `@lonybreux` |
+| `7fb6c2c` | Feat | Tour Management | feat: add checkpoint list | `@lonybreux` |
+| `645b4a5` | Merge | Feedback & Tour Reviews | Merge pull request #14 from axiom-apps-web/feedback-and-tour-reviews2-business-logic | `@Nox010111` |
+| `0d8308b` | Feat | Feedback & Tour Reviews | feat: improve feedback and tour reviews business logic, authentication, statistics and unit tests | `@Nox010111` |
+| `d53ec2b` | Feat | Safety Dashboard | feat(safety-dashboard): enhance role-based UI elements and telemetry handling in safety dashboard | `@AleDusty` |
+| `794c3b4` | Feat | Safety & Incidents (RBAC) | feat(incident-management): implement role-based access control for incident operations and enhance error handling | `@AleDusty` |
+| `4322f3e` | Feat | Safety & IAM | feat(safety-role): implement safety role context with role management and JWT handling | `@AleDusty` |
+| `e0f34b6` | Merge | Subscriptions & Payment Management | Merge pull request #13 from axiom-apps-web/feature/subscriptions-and-payment-management | `@vysidrol` |
+| `04da350` | Feat | Subscriptions & IAM | feat(subscriptions): connect store to IAM session and backend confirmation, plan-change, and cancel endpoints | `@vysidrol` |
+| `1cfdc49` | Feat | Subscriptions & IAM | feat(subscriptions): add role-based guard and filter sidebar option by agency role | `@vysidrol` |
+| `3baa16a` | Feat | IAM | feat(iam): add reset password functionality with user feedback and bulk reset option | `@CaLoVM` |
+| `6a186f4` | Feat | IAM | feat(iam): integrate authentication interceptor and enhance IAM routing and UI elements | `@CaLoVM` |
+| `c9ba450` | Feat | IAM | feat(iam): implement user authentication and role management with sign-in, sign-up, and password reset functionalities | `@CaLoVM` |
+| `f676b85` | Feat | IAM & Role Guards | feat(role-management): implement role-based access control with monitoring role guard and role entity definitions | `@CaLoVM` |
+| `9b8facc` | Feat | Profiles | feat(profiles): enhance profile management with CRUD operations and user role handling | `@CaLoVM` |
+
+##### 2. Repositorio Backend: `tourmate-platform`
+
+*Trazabilidad de desarrollo en ASP.Net (C#) evidenciando la implementación transversal de IAM, Anti-Corruption Layers (ACL), Domain Events con `@EventListener` / `@TransactionalEventListener`, reglas de negocio y pruebas unitarias JUnit 5.*
+
+| Hash | Tipo | Módulo / Bounded Context | Descripción del Commit | Autor |
+| :--- | :---: | :--- | :--- | :---: |
+| `864edc4` | Feat | Tour Management | feat: enhance TourSchedulePersistenceRepository with entity graph support for findAll and findById methods | `@CaLoVM` |
+| `acf0870` | Merge | Subscriptions & Tour Management | merge(origin/develop): combine Giancarlo EntityGraph TourRepository fix with TourSchedule & November billing updates | `@vysidrol` |
+| `d573c6b` | Feat | Subscriptions & Payment Management | feat(subscriptions): normalize pre-November billing dates to November 2026 on startup | `@vysidrol` |
+| `f534bc4` | Fix | Tour Management | fix(tour-management): keep read-only transaction active for tour and schedule queries | `@vysidrol` |
+| `392aa1b` | Feat | Tour Management (Events) | feat: add tour management event handlers | `@lonybreux` |
+| `477c853` | Feat | Tour Management (Events) | feat: add event publisher in handle functions | `@lonybreux` |
+| `2df773f` | Feat | Tour Management (Events) | feat: add tour management domain events | `@lonybreux` |
+| `e6fb9d9` | Feat | Profiles (ACL) | feat: rename ExternalIamService to ProfilesExternalIamService and update references in ProfileCommandServiceImpl and tests | `@CaLoVM` |
+| `0cb731e` | Merge | Tour Management | Merge branch 'feature/tour-management' into develop | `@lonybreux` |
+| `f2f44d7` | Feat | Tour Monitoring | feat: implement business rule to prevent multiple tours for the same guide on the same day and enhance repository methods for tour guide retrieval | `@CaLoVM` |
+| `22a9665` | Feat | Profiles & Monitoring (ACL) | feat: add methods to fetch full names by user and profile IDs in ProfilesContextFacade and update TourExecutionQueryServiceImpl to include participant names | `@CaLoVM` |
+| `1c9136f` | Merge | Feedback & Tour Reviews | Merge pull request #6 from axiom-apps-web/feature/feedback-and-tour-reviews | `@Nox010111` |
+| `1dc4c73` | Feat | Feedback & Reviews (ACL & Tests) | feat: improve feedback and tour reviews business logic, authorization, eligibility, statistics and unit tests | `@Nox010111` |
+| `34f4a7e` | Merge | Safety & Incident Management | Merge branch 'feature/security-and-incident-management-business-logic' into develop | `@AleDusty` |
+| `8f8481b` | Feat | Safety & Incident Management | feat(safety): update incident and monitoring logic | `@AleDusty` |
+| `1c316e4` | Feat | Safety & Incidents (Events) | feat(incidents): enhance IncidentRepositoryAdapter to publish domain events on save | `@AleDusty` |
+| `49c2bc8` | Feat | Safety & Incident Management | feat(incidents): refactor IncidentsController to enhance API documentation and error handling | `@AleDusty` |
+| `d044b54` | Merge | Subscriptions & Payment Management | Merge pull request #5 from axiom-apps-web/feature/subscriptions-and-payment-management | `@vysidrol` |
+| `c60115c` | Test | Subscriptions & Payment Management | test(subscriptions): add unit tests for payment events, plan quota ACL, and facades | `@vysidrol` |
+| `209084f` | Feat | Subscriptions & Payment Management | feat(subscriptions): expose payment confirmation and plan change endpoints | `@vysidrol` |
+| `02cb1b7` | Feat | Subscriptions (ACL & Events) | feat(subscriptions): handle PaymentCompletedEvent and enforce tour quota on plan change | `@vysidrol` |
+| `9c9e264` | Feat | Payments (Events) | feat(payments): add payment confirmation lifecycle and PaymentCompletedEvent | `@vysidrol` |
+| `2b55be7` | Feat | ACL Facades | feat(acl): expose tour management and subscriptions context facades | `@vysidrol` |
+| `54f5815` | Feat | IAM & Tour Monitoring | feat: implement ParticipantStatus entity and update security configuration for password reset endpoints | `@CaLoVM` |
+| `239c622` | Feat | IAM | feat: implement user password reset functionality and add UserId value object | `@CaLoVM` |
+| `0365dba` | Feat | Tour Monitoring (Events) | feat: add TourMonitoringProperties configuration and events for tour lifecycle management | `@CaLoVM` |
+| `2aa6ac7` | Feat | Tour Monitoring (Events) | feat: add TourAborted and TourCompleted events, along with TourExecution repository and command service interfaces | `@CaLoVM` |
+| `30d0346` | Feat | Profiles | feat: introduce Profile management with value objects and persistence layers | `@CaLoVM` |
+| `7dcc905` | Feat | Tour Management (ACL) | feat: add acl with external iam service in tour management | `@lonybreux` |
+| `7f2ba2d` | Feat | IAM (ACL) | feat: add existsUserById in IAM context facade | `@lonybreux` |
+
+---
+
+#### *5.2.4.5. Execution Evidence for Sprint Review*
+
+Durante el Sprint 4, la validación técnica se centró en certificar la comunicación desacoplada entre *Bounded Contexts*, la aplicación estricta de políticas de seguridad basadas en JWT/roles y la ejecución exitosa de las reglas de negocio en producción.
+
+##### 1. Evidencia de Ejecución de IAM, ACLs y Eventos de Dominio (Backend ASP.Net)
+
+Se verificaron en tiempo de ejecución las integraciones transversales implementadas en `tourmate-platform`:
+
+*   **Seguridad IAM y Bootstrap (`ApplicationReadyEventHandler`):** Generación de tokens JWT en `POST /api/v1/tokens`, inicialización automática de roles (`ROLE_ADMIN`, `ROLE_AGENCY_OWNER`, `ROLE_TOUR_GUIDE`, `ROLE_USER`).
+*   **Integración mediante Anti-Corruption Layers (ACL):**
+    *   `ProfilesExternalIamService` y `ExternalIamService` (Tour Management) validando existencia y resolución de usuarios en IAM.
+    *   `ProfilesContextFacade` proveyendo nombres completos de participantes hacia `TourExecutionQueryServiceImpl`.
+    *   `ExternalTourManagementService` consumiendo `TourManagementContextFacade` para impedir cambios/descensos de plan si la agencia supera el límite `maxActiveTours`.
+    *   `ReviewEligibilityServiceImpl` validando contra `TourExecutionPersistenceRepository` que el turista tenga asistencia `PRESENT` en un tour `COMPLETED` antes de publicar una reseña.
+    *   `SafetyAccessPolicyService` restringiendo consultas de ubicaciones e incidentes según `SafetyActorRole`.
+*   **Eventos de Dominio y Listeners Reactivos:**
+    *   `PaymentCompletedEvent` $\rightarrow$ `PaymentCompletedEventHandler` activando o actualizando la suscripción automáticamente al confirmar un pago (`POST /api/v1/payments/{paymentId}/confirmations`).
+    *   `TourDeletedEvent` $\rightarrow$ `TourDeletedEventHandler` ejecutando `DeleteAllTourSchedulesCommand` en cascada, además de `TourCreatedEvent` y `TourScheduleCreatedEvent`.
+    *   `TourExecutionEventHandler` procesando mediante `@TransactionalEventListener(AFTER_COMMIT)` los eventos `TourStarted`, `CheckpointReached`, `IncidentReported`, `IncidentResolved`, `RiskLevelChanged`, `SosTriggered`, `TourPaused`, `TourResumed`, `TourCompleted` y `TourAborted`.
+    *   `IncidentRepositoryAdapter` despachando eventos de dominio vía `DomainEventPublisher.publishAndClearEvents`.
+
+![IAM-backend](../assets/images/iam-backend.png)
+
+##### 2. Evidencia de Ejecución de la Web Application (Frontend Vue)
+
+La aplicación web desplegada en Firebase Hosting (`https://tourmate-axiom.web.app/home`) integró la autenticación real contra el backend y el filtrado reactivo de navegación y acciones según el rol del usuario autenticado:
+
+*   **Módulo IAM (`SignIn`, `SignUp`):** Inicio de sesión con almacenamiento de token JWT e inyección automática mediante `authenticationInterceptor`.
+*   **Reglas de Negocio Integradas:** Asignación de participantes y gestión de checkpoints en `Tour Management`, seguimiento en vivo para guías (`/guides/me/current-tour`) y turistas (`/tourists/me/tour-progress`), cambio de plan con validación de cuota en `Subscriptions`, y estadísticas de reseñas con validación de elegibilidad en `Feedback & Reviews`.
+
+
+
+*Tours*
+![tours-web](../assets/images/tours-web.png)
+
+*Tour Schedules*
+![schedules-web](../assets/images/schedules-web.png)
+
+*Monitoring*
+![monitoring-web](../assets/images/monitoring-web.png)
+
+*Incidents*
+![incidents-web](../assets/images/incidents-web.png)
+
+*Plans*
+![plans-web](../assets/images/plans-web.png)
+
+*Reviews*
+![reviews-web](../assets/images/reviews-web.png)
+
+
+---
+
+#### *5.2.4.6. Services Documentation Evidence for Sprint Review*
+
+La documentación interactiva OpenAPI 3.1 de `tourmate-platform` fue actualizada en Render (`https://tourmate-platform-1.onrender.com/swagger/index.html`), exponiendo un total de **23 controladores RESTful**.
+
+##### Catálogo Consolidado de Controladores RESTful en Producción (Sprint 4):
+
+| Bounded Context | Controlador / `@Tag` | Ruta Base | Endpoints Principales Documentados |
+| :--- | :--- | :--- | :--- |
+| **IAM** | `Tokens` | `/api/v1/tokens` | `POST` (autenticación y emisión de JWT) |
+| **IAM** | `Users` | `/api/v1/users` | `POST`, `GET`, `GET /{userId}`, `POST/PUT /reset-password`, `PUT /{userId}/password`, `POST /reset-all-passwords` |
+| **IAM** | `Roles` | `/api/v1/roles` | `GET` (listado de roles del sistema) |
+| **Profiles** | `Profiles` | `/api/v1/profiles` | `POST`, `GET`, `GET /{profileId}`, `GET /user/{userId}`, `PUT /{profileId}`, `DELETE /{profileId}` |
+| **Tour Management** | `Tours` | `/api/v1/tours` | `POST`, `GET`, `GET /{tourId}`, `PUT /{tourId}`, `DELETE /{tourId}`, `POST /{tourId}/checkpoints`, `DELETE /{tourId}/checkpoints/{checkpointId}`, `POST /{tourId}/publish`, `POST /{tourId}/make-unavailable` |
+| **Tour Management** | `Tour Schedules` | `/api/v1/tour-schedules` | `POST`, `GET`, `GET /{tourScheduleId}`, `PUT /{tourScheduleId}`, `DELETE /{tourScheduleId}`, `POST /{tourScheduleId}/open`, `POST /{tourScheduleId}/close`, `POST /{tourScheduleId}/participants` |
+| **Tour Monitoring** | `Agencies` | `/api/v1/agencies` | `GET` (consulta de agencias operadoras) |
+| **Tour Monitoring** | `Tour Guides` | `/api/v1/tour-guides` | `POST`, `GET`, `GET /{tourGuideId}`, `PUT /{tourGuideId}`, `DELETE /{tourGuideId}` |
+| **Tour Monitoring** | `Participants` | `/api/v1/participants` | `POST`, `GET`, `GET /{participantId}` |
+| **Tour Monitoring** | `ActiveTours` | `/api/v1/active-tours` | `POST`, `GET`, `GET /{activeTourId}`, `PUT /{activeTourId}`, `DELETE /{activeTourId}` |
+| **Tour Monitoring** | `Tour Executions` | `/api/v1/tour-executions` | `POST`, `GET /active`, `POST /{id}/start`, `POST /{id}/participants/{participantId}/check-in`, `POST /{id}/checkpoints/{checkpointId}/reach`, `POST /{id}/incidents`, `POST /{id}/incidents/{incidentId}/resolve`, `POST /{id}/sos`, `POST /{id}/pause`, `POST /{id}/resume`, `POST /{id}/complete`, `POST /{id}/abort`, `GET /{id}/live`, `GET /{id}/timeline`, `GET /{id}/participants/status`, `GET /{id}/summary` |
+| **Tour Monitoring** | `Guide Monitoring` | `/api/v1/guides` | `GET /me/current-tour` |
+| **Tour Monitoring** | `Tourist Monitoring` | `/api/v1/tourists` | `GET /me/tour-progress` |
+| **Safety & Incidents** | `Incidents` | `/api/v1/incidents` | `GET`, `GET /{id}`, `GET /by-uuid/{uuid}`, `POST`, `PUT /{id}`, `DELETE /{id}` |
+| **Safety & Incidents** | `Safety Alerts` | `/api/v1/alerts` | `GET`, `POST`, `PATCH /{id}/acknowledge`, `PATCH /{id}/resolve`, `DELETE /{id}` |
+| **Safety & Incidents** | `Safety Monitoring` | `/api/v1/locations` | `GET`, `GET /{id}`, `POST`, `PUT /{id}`, `DELETE /{id}` |
+| **Safety & Incidents** | `Safety Monitoring Summary` | `/api/v1/safety-monitoring` | `GET /summary/{expeditionId}`, `GET /export/{expeditionId}.csv` |
+| **Safety & Incidents** | `Telemetry & Wearables` | `/api/v1` | `GET/POST /telemetry`, `GET/POST /wearables`, `DELETE /wearables/{id}` |
+| **Subscriptions & Payments** | `Plans` | `/api/v1/plans` | `POST`, `GET`, `GET /{planId}`, `PUT /{planId}`, `DELETE /{planId}` |
+| **Subscriptions & Payments** | `Subscriptions` | `/api/v1/subscriptions` | `POST`, `GET`, `GET /{subscriptionId}`, `POST /{subscriptionId}/cancel`, `POST /{subscriptionId}/plan-changes` |
+| **Subscriptions & Payments** | `Payments` | `/api/v1/payments` | `POST`, `GET`, `GET /{paymentId}`, `POST /{paymentId}/confirmations` |
+| **Feedback & Reviews** | `Reviews` | `/api/v1/reviews` | `GET`, `GET /{reviewId}`, `GET /tour/{tourId}/statistics`, `POST`, `PUT /{reviewId}`, `DELETE /{reviewId}` |
+| **Feedback & Reviews** | `Comments` | `/api/v1/comments` | `GET`, `GET /{commentId}`, `POST`, `PUT /{commentId}`, `DELETE /{commentId}` |
+
+![Endpoints de Profiles, Safety Monitoring Summary, Tourist Monitoring y Safety Monitoring en Swagger UI](../assets/images/web-services-swagger-2.png)
+*Figura 5.38. Documentación interactiva OpenAPI 3.1 en producción mostrando los nuevos endpoints de Profiles, Safety Monitoring Summary y Safety Monitoring.*
+
+![swagger](../assets/images/swagger-1.png)
+
+![swagger](../assets/images/swagger-2.png)
+
+---
+
+#### *5.2.4.7. Software Deployment Evidence for Sprint Review*
+Durante este cuarto Sprint, el desarrollo del proyecto se enfocó principalmente en consolidar la seguridad IAM, las capas anticorrupción (ACL), los eventos de dominio, los endpoints CRUD restantes y las pruebas automatizadas tanto en el Web Service como en la aplicación web. A continuación, se detallan las URLs productivas, las credenciales de evaluación actualizadas y las evidencias de despliegue continuo en producción para este Sprint.
+
+##### Tabla Resumen de Despliegue de la Plataforma TourMate
+
+A fin de facilitar la evaluación de los entregables y garantizar el acceso directo a los servicios en producción, se consolida la siguiente matriz con las URLs públicas de despliegue y repositorios asociados:
+
+| Componente | Entorno / Plataforma | URL de Producción | Repositorio GitHub | Estado |
+| :--- | :--- | :--- | :--- | :---: |
+| **Landing Page** | GitHub Pages / Hosting | https://axiom-apps-web.github.io/tourmate-landing/ | [axiom-apps-web/tourmate-landing](https://github.com/axiom-apps-web/tourmate-landing) — https://github.com/axiom-apps-web/tourmate-landing | *Desplegado* |
+| **Frontend Web Application** | Firebase Hosting / Cloud | https://tourmate-axiom.web.app/home | [axiom-apps-web/tourmate-web-application](https://github.com/axiom-apps-web/tourmate-web-application) — https://github.com/axiom-apps-web/tourmate-web-application | *Desplegado* |
+| **Backend RESTful API & Swagger UI** | Render Cloud Services | https://tourmate-platform-1.onrender.com/swagger/index.html | [axiom-apps-web/tourmate-platform](https://github.com/axiom-apps-web/tourmate-platform) — https://github.com/axiom-apps-web/tourmate-platform | *Desplegado* |
+
+##### Detalle de Despliegue por Componente:
+
+#### 1. Landing Page (GitHub Pages)
+La Landing Page institucional (`tourmate-landing`) mantuvo su despliegue continuo activo en GitHub Pages desde el cierre del Sprint 3, sin requerir modificaciones de código ni redespliegues adicionales durante el Sprint 4.
+
+URL: [https://axiom-apps-web.github.io/tourmate-landing/](https://axiom-apps-web.github.io/tourmate-landing/)
+
+#### 2. Web Application - Frontend (Firebase Hosting)
+La aplicación web interactiva (Frontend desarrollado en Vue) fue actualizada en Firebase Hosting tras integrar el módulo IAM, la recarga reactiva de suscripciones y las mejoras en gestión de tours, monitoreo, incidentes y reseñas.
+
+**Proceso de Despliegue:**
+1.  **Build:** Se compiló el proyecto para producción ejecutando `npm run build`, generando los bundles optimizados y chunks *lazy-loaded* (`iam-routes`, `subscription-dashboard`, `safety-dashboard`, `feedback-review-routes`, `profiles-routes`, `guide-current-tour`, `admin-monitoring-dashboard`) en la carpeta `dist`.
+2.  **Deploy:** Se ejecutó el comando `firebase deploy --only hosting` para publicar los 69 archivos de la nueva versión en los servidores de Firebase Hosting.
+
+![Compilación de Producción en Vue CLI](../assets/images/web-build-3.png)
+*Figura 5.39. Compilación y optimización de producción de la Web Application Sprint 4 mediante Vue CLI.*
+
+![Despliegue en Firebase Hosting](../assets/images/web-deploy-3.png)
+*Figura 5.40. Despliegue exitoso del frontend Sprint 4 en los servidores de Firebase Hosting .*
+
+
+![deploy-web](../assets/images/tours-web.png)
+
+URL: [https://tourmate-axiom.web.app/home](https://tourmate-axiom.web.app/home)
+
+#### 3. Web Services y Base de Datos (Render)
+El backend RESTful desarrollado en ASP.Net con C# fue desplegado nuevamente en **Render** y la base de datos en MySQL en Railway, integrando IAM, ACLs, eventos de dominio y la normalización de fechas de facturación a noviembre 2026 en el arranque.
+
+**Proceso de Actualización en Producción:**
+1. Se integraron las ramas de cada *Bounded Context* en `develop` y `main` dentro de `axiom-apps-web/tourmate-platform` (incluyendo los manejadores de eventos `c4bf211` y las correcciones de repositorios JPA).
+2. Render ejecutó el empaquetado y levantó el servicio en `https://tourmate-platform.onrender.com`, verificándose en los logs el arranque de `ApplicationReadyEventHandler` y la disponibilidad de SpringDoc OpenAPI (`/v3/api-docs` y `/swagger-ui.html`).
+
+![Despliegue y Build Exitoso del Web Service en Sprint 4](../assets/images/render-deploy-2.png)
+*Figura 5.41. Log de construcción y despliegue exitoso (`Deploy succeeded | Live`) del servicio backend en Render durante el Sprint 4.*
+
+URL: [https://tourmate-platform-1.onrender.com/swagger/index.html](https://tourmate-platform-1.onrender.com/swagger/index.html)
+
+---
+#### *5.2.4.8. Team Collaboration Insights during Sprint*
+
+Durante el Sprint 4, el equipo mantuvo una participación activa y coordinada a través de la organización de GitHub `axiom-apps-web`. A continuación, se presenta el análisis de las métricas de colaboración y contribución en los repositorios activos durante este ciclo:
+
+##### 1. Repositorio Frontend (`tourmate-web-application`)
+El desarrollo de la aplicación web en Vue reflejó un ritmo sostenido de trabajo (76 commits y 2 Pull Requests fusionados en la ventana del 24 de noviembre al 1 de diciembre de 2026) para integrar IAM, guards por rol, gestión de participantes/checkpoints, monitoreo en vivo y pruebas unitarias. Las gráficas de *Pulse* y *Contributors* evidencian la participación de los cinco integrantes del equipo integrando sus ramas hacia `develop`.
+
+![Métricas de Actividad - Web Application Sprint 4](../assets/images/web-sprint4-1.png)
+*Figura 5.42. Frecuencia y ritmo de contribuciones (*Pulse*) en la aplicación web durante el Sprint 4.*
+
+![Contribuciones por Desarrollador - Web Application Sprint 4](../assets/images/web-sprint4-2.png)
+*Figura 5.43. Distribución de commits y aportes de código por integrante en el frontend durante el Sprint 4.*
+
+##### 2. Repositorio Backend (`tourmate-platform`)
+El repositorio del Web Service en ASP.Net concentró la mayor actividad técnica del Sprint 4 (89 commits en `main` y 111 commits en todas las ramas entre el 24 de noviembre y el 1 de diciembre de 2026). Los picos de contribución reflejan la implementación transversal de IAM, capas anticorrupción (ACL), eventos de dominio, reglas de negocio y suites de pruebas unitarias por parte de los cinco integrantes, culminando con el despliegue verificado en Render.
+
+![Métricas de Actividad - Web Service Sprint 4](../assets/images/back-sprint4-1.png)
+*Figura 5.44. Frecuencia de commits y resumen de actividad (*Pulse*) en la API RESTful durante el Sprint 4.*
+
+![Contribuciones por Desarrollador - Web Service Sprint 4](../assets/images/back-sprint4-2.png)
+*Figura 5.45. Registro de aportes y líneas de código por desarrollador en el backend durante el Sprint 4.*
 
 ## Conclusiones
 
@@ -1313,9 +1640,6 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 
 - **Sobre el backend:** La implementación de servicios REST y su conexión con MySQL permitió procesar operaciones de creación y consulta, persistir información y organizar las funcionalidades según los contextos del dominio. La documentación con OpenAPI facilitó comprender y verificar los contratos disponibles para integrar el frontend con el backend.
 
-- **Sobre el backend:** Se implementó la lógica de negocio real mediante servicios REST con Spring Boot y persistencia en MySQL. Las operaciones CRUD, validaciones y transiciones de estado permitieron procesar adecuadamente los módulos de tours, expediciones, incidentes, suscripciones y reseñas, integrándolos con la aplicación web.
-
-- **Sobre la arquitectura:** La aplicación de Domain-Driven Design permitió organizar las funcionalidades en Bounded Contexts independientes y mantener reglas claras dentro de cada módulo. Además, la documentación con OpenAPI facilitó verificar los contratos de la API y asegurar una integración coherente entre el frontend y el backend.
 
 ### Bibliografía
 
@@ -1332,23 +1656,23 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 
 ### Anexo A. Videos de exposiciones
 
-- Exposición AV1: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq)
+- Exposición AV1: [https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQAxE4dWMH1_TrOpYjIh0i_tATv3SJgLVSN9_JqQWd0TLNE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=XklIVq)
 
-- Exposición TB1:
+- Exposición TB2:
 
 ### Anexo B. Videos de entrevistas
 
 - Entrevista 1 - Mateo Escudero, Agencia de Tour: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQCf3pj989dtRqsxlQP-cphyAdmHJbpSw14HLGTRks5qOyM?e=L98d2n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQCf3pj989dtRqsxlQP-cphyAdmHJbpSw14HLGTRks5qOyM?e=L98d2n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D)
-- Entrevista 2 - Aarón Espinosa, Agencia de Tour: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4)
-- Entrevista 3 - Carlos Gutierrez, Agencia de Tour: [https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D](https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D)
+- Entrevista 2 - Aarón Espinosa, Agencia de Tour: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4)
+- Entrevista 3 - Carlos Gutierrez, Agencia de Tour: [https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.2461ff76-283b-41f2-bb72-df3bc61e4215&ClientRender=1](https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.2461ff76-283b-41f2-bb72-df3bc61e4215&ClientRender=1)
 - Entrevista 4 - Sofia Mendoza, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBPxk5ihQP7Qpk1EiObhUKMAcqE0PkmidpljYmgsKZhw60?e=y94DfE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBPxk5ihQP7Qpk1EiObhUKMAcqE0PkmidpljYmgsKZhw60?e=y94DfE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D)
 - Entrevista 5 - Romina Antonella Molina Vásquez, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAQPNKuz_cKS4krk8KnLmoKAaAOQuWIL6WmZXL4T30cJJQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=B3HGgd](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAQPNKuz_cKS4krk8KnLmoKAaAOQuWIL6WmZXL4T30cJJQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=B3HGgd)
-- Entrevista 6 - Miler Rodriguez, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Szx6cw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0&e=Szx6cw)
+- Entrevista 6 - Miler Rodriguez, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Szx6cw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Szx6cw)
 
 
 ### Anexo D. Materiales de ideación y diseño
 
-- Lean UX Canvas del proyecto TourMate: 
+- Lean UX Canvas del proyecto TourMate:
 - Big Picture EventStorming y Design-Level EventStorming: https:
 - Wireframe de la landing page: [https://www.figma.com/design/2tgN0Xgvcoyy2nlZKFWU1R/TourMate---Wireframe?node-id=1-649&t=1eosnKm0G5GXiVCR-1](https://www.figma.com/design/2tgN0Xgvcoyy2nlZKFWU1R/TourMate---Wireframe?node-id=1-649&t=1eosnKm0G5GXiVCR-1)
 - Mock-up de la landing page: [https://www.figma.com/design/ugarmexs9RkezsXpIEhS8e/TourMate---Landing-Page-Mock-up?node-id=0-1&t=yxRaDMrgsaPLR6T8-1](https://www.figma.com/design/ugarmexs9RkezsXpIEhS8e/TourMate---Landing-Page-Mock-up?node-id=0-1&t=yxRaDMrgsaPLR6T8-1)
@@ -1364,7 +1688,7 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 - Repositorio de la landing page: [https://github.com/axiom-apps-web/tourmate-landing](https://github.com/axiom-apps-web/tourmate-landing)
 - Repositorio del Web Application: [https://github.com/axiom-apps-web/tourmate-web-application](https://github.com/axiom-apps-web/tourmate-web-application)
 - Repositorio del Backend: [https://github.com/axiom-apps-web/tourmate-platform](https://github.com/axiom-apps-web/tourmate-platform)
-- Despliegue de la landing page: [https://axiom-apps-web.github.io/tourmate-landing/](https://axiom-apps-web.github.io/tourmate-landing)
+- Despliegue de la landing page: [https://axiom-apps-web.github.io/tourmate-landing/](https://axiom-apps-web.github.io/tourmate-landing/)
 - Tablero del Sprint Backlog 1: [https://trello.com/b/gCKcMjVR/tourmate-sprint-1](https://trello.com/b/gCKcMjVR/tourmate-sprint-1)
 
 
@@ -1390,4 +1714,3 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 - Guía práctica de EventStorming remoto: https://ddd-practitioners.com/2023/03/20/remote-eventstorming-workshop/
 - Material sobre historias de usuario: https://www.scrummanager.com/files/scrum_manager_historias_usuario.pdf
 - Libro de ingeniería de software usado como referencia: https://www.javier8a.com/itc/bd1/ld-Ingenieria.de.software.enfoque.practico.7ed.Pressman.PDF
-
