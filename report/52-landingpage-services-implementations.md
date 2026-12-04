@@ -905,14 +905,14 @@ Para certificar el correcto funcionamiento de la arquitectura backend bajo DDD y
 ##### 4. Video de Demostración y Ejecución del Sprint 3
 Siguiendo los lineamientos de evaluación del Sprint Review, se estableció el registro audiovisual técnico demostrando la operatividad integrada de los tres productos (Landing Page, Web Application y Backend RESTful con MySQL):
 
-**Sprint 3 Live Demonstration Video:** `[url]`  
+**Sprint 3 Live Demonstration Video:** `[url]`
 
 
 ---
 
 #### *5.2.3.6. Services Documentation Evidence for Sprint Review*
 
-El backend de TourMate cuenta con documentación interactiva estandarizada bajo la especificación **OpenAPI 3.1**, y desplegada públicamente en la nube en el entorno de producción de Render:  
+El backend de TourMate cuenta con documentación interactiva estandarizada bajo la especificación **OpenAPI 3.1**, y desplegada públicamente en la nube en el entorno de producción de Render:
 **URL de Swagger UI en Producción:** [https://tourmate-platform-1.onrender.com/swagger/index.html](https://tourmate-platform-1.onrender.com/swagger/index.html)
 
 
@@ -920,37 +920,37 @@ El backend de TourMate cuenta con documentación interactiva estandarizada bajo 
 
 A continuación, se documenta la totalidad de los controladores y endpoints interactivos expuestos en Swagger UI, organizados por bounded context:
 
-**1. Vista General de la Plataforma y Monitoreo de Expediciones (Tour Monitoring):**  
+**1. Vista General de la Plataforma y Monitoreo de Expediciones (Tour Monitoring):**
 Muestra la cabecera del servicio con la especificación OpenAPI 3.1, la selección del servidor, el botón de autorización mediante token y los endpoints CRUD para la administración del ciclo de vida de las expediciones activas (`Active Tours`).
 
 ![Vista General de Swagger UI y Endpoints de Active Tours](../assets/images/sprint3-swagger-overview.png)
 *Figura 5.17. Vista general de la especificación OpenAPI de TourMate Platform y endpoints de Active Tours.*
 
-**2. Endpoints de Pagos y Planes Comerciales (Subscriptions and Payment Management):**  
+**2. Endpoints de Pagos y Planes Comerciales (Subscriptions and Payment Management):**
 Endpoints CRUD para el registro de pagos de las agencias (`Payments`) y para el catálogo de planes de suscripción (`Plans`).
 
 ![Endpoints de Pagos y Planes](../assets/images/sprint3-swagger-payments-plans.png)
 *Figura 5.18. Endpoints interactivos documentados para Payments y Plans.*
 
-**3. Endpoints de Suscripciones e Incidentes (Subscriptions and Payment Management / Safety and Incident Management):**  
+**3. Endpoints de Suscripciones e Incidentes (Subscriptions and Payment Management / Safety and Incident Management):**
 Endpoints CRUD para el ciclo de vida de las suscripciones de las agencias (`Subscriptions`) y para la gestión de incidentes de seguridad reportados en campo (`Incidents`).
 
 ![Endpoints de Suscripciones e Incidentes](../assets/images/sprint3-swagger-subscriptions-incidents.png)
 *Figura 5.19. Endpoints interactivos documentados para Subscriptions e Incidents.*
 
-**4. Endpoints de Ubicaciones, Autenticación y Usuarios (Safety and Incident Management / IAM):**  
+**4. Endpoints de Ubicaciones, Autenticación y Usuarios (Safety and Incident Management / IAM):**
 Endpoints CRUD para el registro de ubicaciones asociadas a los incidentes (`Locations`), registro e inicio de sesión (`Authentication`), generación de tokens de acceso (`Tokens`) y consulta de usuarios (`Users`).
 
 ![Endpoints de Ubicaciones, Autenticación y Usuarios](../assets/images/sprint3-swagger-locations-iam.png)
 *Figura 5.20. Endpoints interactivos documentados para Locations, Authentication, Tokens y Users.*
 
-**5. Endpoints de Reseñas y Comentarios (Feedback and Tour Reviews):**  
+**5. Endpoints de Reseñas y Comentarios (Feedback and Tour Reviews):**
 Endpoints CRUD para la calificación de tours de 1 a 5 estrellas (`Reviews`), con filtro opcional por tour, y para agregar, editar y eliminar los comentarios de cada reseña (`Comments`).
 
 ![Endpoints de Reseñas y Comentarios](../assets/images/sprint3-swagger-reviews.png)
-*Figura 5.21. Endpoints interactivos documentados para Reviews y Comments.* 
+*Figura 5.21. Endpoints interactivos documentados para Reviews y Comments.*
 
-**6. Endpoints de Gestión de Tours (Tour Management):**  
+**6. Endpoints de Gestión de Tours (Tour Management):**
 Endpoints CRUD para el catálogo de tours de las agencias (`Tour`), con su título, descripción, duración, nivel de dificultad, precio y checkpoints.
 
 ![Endpoints de Gestión de Tours](../assets/images/sprint3-swagger-tours.png)
@@ -1313,6 +1313,9 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 
 - **Sobre el backend:** La implementación de servicios REST y su conexión con MySQL permitió procesar operaciones de creación y consulta, persistir información y organizar las funcionalidades según los contextos del dominio. La documentación con OpenAPI facilitó comprender y verificar los contratos disponibles para integrar el frontend con el backend.
 
+- **Sobre el backend:** Se implementó la lógica de negocio real mediante servicios REST con Spring Boot y persistencia en MySQL. Las operaciones CRUD, validaciones y transiciones de estado permitieron procesar adecuadamente los módulos de tours, expediciones, incidentes, suscripciones y reseñas, integrándolos con la aplicación web.
+
+- **Sobre la arquitectura:** La aplicación de Domain-Driven Design permitió organizar las funcionalidades en Bounded Contexts independientes y mantener reglas claras dentro de cada módulo. Además, la documentación con OpenAPI facilitó verificar los contratos de la API y asegurar una integración coherente entre el frontend y el backend.
 
 ### Bibliografía
 
@@ -1336,11 +1339,11 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 ### Anexo B. Videos de entrevistas
 
 - Entrevista 1 - Mateo Escudero, Agencia de Tour: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQCf3pj989dtRqsxlQP-cphyAdmHJbpSw14HLGTRks5qOyM?e=L98d2n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQCf3pj989dtRqsxlQP-cphyAdmHJbpSw14HLGTRks5qOyM?e=L98d2n&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D)
-- Entrevista 2 - Aarón Espinosa, Agencia de Tour: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4)
-- Entrevista 3 - Carlos Gutierrez, Agencia de Tour: [https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.2461ff76-283b-41f2-bb72-df3bc61e4215&ClientRender=1](https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp.Web&referrerScenario=AddressBarCopied.view.2461ff76-283b-41f2-bb72-df3bc61e4215&ClientRender=1)
+- Entrevista 2 - Aarón Espinosa, Agencia de Tour: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAofZYR8ATPSbWHvKq3vOSvAZ1mk5uCZxK_sr8rN9qoqI4?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=CzroE4)
+- Entrevista 3 - Carlos Gutierrez, Agencia de Tour: [https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D](https://upcedupe-my.sharepoint.com/personal/u202319057_upc_edu_pe/_layouts/15/stream.aspx?id=/personal/u202319057_upc_edu_pe/Documents/Entrevista+DAOP.mp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D)
 - Entrevista 4 - Sofia Mendoza, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBPxk5ihQP7Qpk1EiObhUKMAcqE0PkmidpljYmgsKZhw60?e=y94DfE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f714_upc_edu_pe/IQBPxk5ihQP7Qpk1EiObhUKMAcqE0PkmidpljYmgsKZhw60?e=y94DfE&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0%3D)
 - Entrevista 5 - Romina Antonella Molina Vásquez, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAQPNKuz_cKS4krk8KnLmoKAaAOQuWIL6WmZXL4T30cJJQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=B3HGgd](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20221g231_upc_edu_pe/IQAQPNKuz_cKS4krk8KnLmoKAaAOQuWIL6WmZXL4T30cJJQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=B3HGgd)
-- Entrevista 6 - Miler Rodriguez, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Szx6cw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Szx6cw)
+- Entrevista 6 - Miler Rodriguez, Turista de aventura: [https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=Szx6cw](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202419483_upc_edu_pe/IQDe0UWGvKUwRojgbs_XPIuJAclsUfNSUJK04_8jjCFOE7A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6IldpZXcifX0&e=Szx6cw)
 
 
 ### Anexo D. Materiales de ideación y diseño
@@ -1361,7 +1364,7 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 - Repositorio de la landing page: [https://github.com/axiom-apps-web/tourmate-landing](https://github.com/axiom-apps-web/tourmate-landing)
 - Repositorio del Web Application: [https://github.com/axiom-apps-web/tourmate-web-application](https://github.com/axiom-apps-web/tourmate-web-application)
 - Repositorio del Backend: [https://github.com/axiom-apps-web/tourmate-platform](https://github.com/axiom-apps-web/tourmate-platform)
-- Despliegue de la landing page: [https://axiom-apps-web.github.io/tourmate-landing/](https://axiom-apps-web.github.io/tourmate-landing/)
+- Despliegue de la landing page: [https://axiom-apps-web.github.io/tourmate-landing/](https://axiom-apps-web.github.io/tourmate-landing)
 - Tablero del Sprint Backlog 1: [https://trello.com/b/gCKcMjVR/tourmate-sprint-1](https://trello.com/b/gCKcMjVR/tourmate-sprint-1)
 
 
@@ -1387,3 +1390,4 @@ El repositorio del Web Service en Spring Boot registró la mayor densidad de act
 - Guía práctica de EventStorming remoto: https://ddd-practitioners.com/2023/03/20/remote-eventstorming-workshop/
 - Material sobre historias de usuario: https://www.scrummanager.com/files/scrum_manager_historias_usuario.pdf
 - Libro de ingeniería de software usado como referencia: https://www.javier8a.com/itc/bd1/ld-Ingenieria.de.software.enfoque.practico.7ed.Pressman.PDF
+
