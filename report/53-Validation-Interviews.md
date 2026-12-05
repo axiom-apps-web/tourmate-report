@@ -142,29 +142,9 @@ Entre los principales aspectos considerados destacan la necesidad de contar con 
 ---
 
 
-**Entrevista de Validación 3:**
-
-![Entrevista de Validación 3]
-
-
-| | |
-| :--- | :--- |
-| **Entrevistador:** | |
-| **Entrevistado:** | |
-| **Edad:** | |
-| **Segmento:** | |
-| **Fecha:** | |
-| **Inicio de la entrevista:** | |
-| **Duración:** | |
-| **Enlace:** | |
-
-**Resumen:**
-
----
-
 ##### Segmento 2: Turistas de Aventura
 
-**Entrevista de Validación 4:**
+**Entrevista de Validación 3:**
 
 ![entrevista-de-validación-4.png](../assets/images/entrevista-de-validaci%C3%B3n-4.png)
 
@@ -185,7 +165,7 @@ En la entrevista realizada a Kevyn Arnold Huerta Urribarri de veintidós años, 
 
 ---
 
-**Entrevista de Validación 5:**
+**Entrevista de Validación 4:**
 
 ![entrevista-de-validacion-5.png](../assets/images/entrevista-de-validacion-5.png)
 
@@ -206,23 +186,6 @@ En la entrevista realizada a Eduardo, de 30 años, se destaca su experiencia rea
 
 ---
 
-**Entrevista de Validación 6:**
-![Entrevista de Validación 6]
-
-| | |
-| :--- | :--- |
-| **Entrevistador:** | |
-| **Entrevistado:** | |
-| **Edad:** | |
-| **Segmento:** | |
-| **Fecha:** | |
-| **Inicio de la entrevista:** | |
-| **Duración:** | |
-| **Enlace:** | |
-
-**Resumen:**
-
----
 
 #### 5.3.3. Evaluaciones según heurísticas
 
@@ -254,21 +217,4 @@ Para priorizar las oportunidades de mejora encontradas, se empleó la escala est
 
 ---
 
-### 5.4. Video About-the-Product
-
-El video *About-the-Product* constituye el artefacto audiovisual de validación demostrativa de la plataforma TourMate. Su objetivo principal es exponer el valor de negocio, la interacción de los usuarios y la operatividad técnica de los servicios implementados a lo largo de los tres Sprints de desarrollo, integrando el frontend en Angular con los servicios backend RESTful en Spring Boot.
-
-#### Ficha Técnica del Video de Producto
-
-| Parámetro | Detalle |
-| :--- | :--- |
-| **Título del Video:** | TourMate - Plataforma Web para Gestión y Monitoreo Seguro de Turismo de Aventura |
-| **Duración:** | 4:30 min |
-| **Fecha de Producción:** | Noviembre 2026 |
-| **Plataforma / Enlace:** | [TourMate – About the Product (OneDrive)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202323010_upc_edu_pe/IQAPtJVrqwuGTZCCC9fHlhMBARrVqF87HanSRUyzDOXRLus?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=IhZXfd) |
-
-![TourMate - About the Product](../assets/images/About-The-Producto-foto.jpeg)
-*Figura 5.31. Captura representativa del video de demostración About the Product.*
-
----
 

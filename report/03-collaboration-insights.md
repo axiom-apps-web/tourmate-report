@@ -64,5 +64,30 @@ El trabajo se desarrolló mediante commits continuos en el repositorio de la org
 
 ![Historial de commits del repositorio del informe en AV2](../assets/images/insights-report-av2-commits.png)
 *Historial de commits de la rama develop del repositorio tourmate-report durante la entrega AV2.*
+
+**TB2**
+
+Para el desarrollo del informe y entregables pertenecientes a la entrega final TB2, se dividió la implementación de la siguiente forma para cada integrante del equipo:
+
+<div align="center">
+
+| Integrante       | Tareas Asignadas                                                                                                                                                                           |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Segura Guerra, Alison Ariana | Desarrollo completo del backend y lógica de negocio en backend y frontend (enfocado en Subscriptions and Payment Management), actualización del informe y video demostrativo final. |
+| Ysidro Llashag, Valeria Milagros     | Desarrollo completo del backend y lógica de negocio en backend y frontend (enfocado en Feedback and Tour Reviews), actualización del registro de versiones y collaboration insights. |
+| Molina Vasquez, Manuel Alejandro      | Desarrollo completo del backend y lógica de negocio en backend y frontend (enfocado en Safety and Incident Management), validación final, conclusiones y anexos del informe. |
+| Carrillo Acho, Matias Renato  | Desarrollo completo del backend y lógica de negocio en backend y frontend (enfocado en Tour Management) y actualización de diagramas de arquitectura en el informe. |
+| Verastigue Martinez, Giancarlo Jose  | Desarrollo completo del backend y lógica de negocio en backend y frontend (enfocado en IAM y Tour Monitoring), integración general de servicios y despliegue final. |
+
+</div>
+
+El trabajo se desarrolló mediante commits continuos en los repositorios de la organización, asegurando trazabilidad, integración continua y colaboración activa del equipo. A continuación, se muestran las evidencias de colaboración en el repositorio del informe durante esta entrega:
+
+![Gráfico de ramas del repositorio del informe en TB2](../assets/images/tb2-report.png)
+*Gráfico de ramas (Network) del repositorio tourmate-report durante la entrega TB2.*
+
+![Historial de commits del repositorio del informe en TB2](../assets/images/tb2-develop.png)
+*Historial de commits de la rama develop del repositorio tourmate-report durante la entrega TB2.*
+
 ---
 <div style="page-break-before: always;"></div>
